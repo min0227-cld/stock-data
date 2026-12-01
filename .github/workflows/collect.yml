@@ -15,12 +15,16 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install finance-datareader pandas
+      - run: pip install finance-datareader pandas pykrx
       - run: python collect.py
+      - name: 수급 (장 마감 뒤와 수동 실행 때만)
+        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '17 7 * * 1-5'
+        continue-on-error: true
+        run: python flows.py
       - name: commit if changed
         run: |
           git config user.name "stock-data-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data summary.json
+          git add data summary.json flows.json 2>/dev/null || git add data summary.json
           git diff --cached --quiet || git commit -m "data $(TZ=Asia/Seoul date +'%Y-%m-%d %H:%M')"
           git push
