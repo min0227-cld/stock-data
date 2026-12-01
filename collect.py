@@ -30,13 +30,17 @@ for row in csv.DictReader(open(ROOT / "tickers.csv", encoding="utf-8")):
         item["warn"] = f"코드 이름 불일치: 거래소 이름은 {names[code]}"
     try:
         df = fdr.DataReader(code, start)
-        df = df[["Open", "High", "Low", "Close", "Volume"]].dropna()
-        df.to_csv(DATA / f"{code}.csv", index_label="Date")
-        c, v = df["Close"], df["Volume"]
+        cols = [x for x in ["Open", "High", "Low", "Close", "Volume"] if x in df.columns]
+        df = df[cols].dropna(subset=["Close"])
+        fname = code.replace("/", "")  # USD/KRW -> USDKRW
+        item["file"] = f"data/{fname}.csv"
+        df.to_csv(DATA / f"{fname}.csv", index_label="Date")
+        c = df["Close"]
+        v = df["Volume"] if "Volume" in df.columns and df["Volume"].fillna(0).sum() > 0 else None
         last = float(c.iloc[-1])
         def ma(n):
             return round(float(c.rolling(n).mean().iloc[-1]), 1) if len(c) >= n else None
-        hi52 = float(df["High"].tail(250).max())
+        hi52 = float((df["High"] if "High" in df.columns else c).tail(250).max())
         item.update({
             "date": df.index[-1].strftime("%Y-%m-%d"),
             "close": last,
@@ -44,7 +48,7 @@ for row in csv.DictReader(open(ROOT / "tickers.csv", encoding="utf-8")):
             "ma20": ma(20), "ma60": ma(60), "ma224": ma(224),
             "hi52": hi52, "from_hi52_pct": round((last / hi52 - 1) * 100, 1),
             "rsi14": round(float(rsi(c).iloc[-1]), 1),
-            "vol_x20": round(float(v.iloc[-1] / v.tail(21).head(20).mean()), 2),
+            "vol_x20": round(float(v.iloc[-1] / v.tail(21).head(20).mean()), 2) if v is not None else None,
         })
     except Exception as e:
         item["error"] = str(e)[:200]
