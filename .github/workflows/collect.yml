@@ -2,7 +2,8 @@ name: collect
 on:
   schedule:
     - cron: "*/30 0-6 * * 1-5"   # 평일 장중 (한국 09:00~15:30) 30분마다
-    - cron: "17 7 * * 1-5"       # 평일 장 마감 뒤 (한국 16:17)
+    - cron: "40 6 * * 1-5"       # 평일 장 마감 뒤 (한국 15:40). GitHub 예약은 늦게 돌 수 있음
+    - cron: "40 8 * * 1-5"       # 한 번 더 (한국 17:40) — 수급·지수 마감값 확보용
   workflow_dispatch: {}          # 수동 실행 버튼
 permissions:
   contents: write
@@ -18,7 +19,7 @@ jobs:
       - run: pip install finance-datareader pandas pykrx
       - run: python collect.py
       - name: 수급 (장 마감 뒤와 수동 실행 때만)
-        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '17 7 * * 1-5'
+        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '40 6 * * 1-5' || github.event.schedule == '40 8 * * 1-5'
         continue-on-error: true
         env:
           KRX_ID: ${{ secrets.KRX_ID }}
