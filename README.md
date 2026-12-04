@@ -5,3 +5,9 @@
 - 결과: `data/<종목코드>.csv` (3년치 일봉), `summary.json` (현재가, 20·60·224일선, 52주 고점, RSI, 거래량 배수)
 - 실행: 평일 장중 30분마다 + 장 마감 뒤 15:40·17:40, Actions 탭에서 수동 실행도 가능
 - 수급: `flows.json` (외국인·기관·개인 순매수, 억원: 오늘, 5일 합, 20일 합, 연속 일수 — 양수=연속 순매수, 음수=연속 순매도), 원본 `data/flows/<코드>.csv`. 장 마감 뒤 실행과 수동 실행 때만 갱신
+
+## 추가 데이터 (2026-12-05)
+- `alerts.json` — 차트 조건 알림 (224선 돌파·이탈·근처, 20/60 골든·데드크로스, 거래량 급증, 52주 신고가 근처, RSI). 매번 갱신.
+- `watch.csv` — 내가 정하는 알림 조건. `code,조건,값,메모` / 조건: 가격이하, 가격이상, 고점대비이하, RSI이하, 224선근처. 설명은 `alerts.py` 맨 위.
+- `fundamentals.json` — PER·PBR·BPS·EPS·배당수익률 (장 마감 뒤, 한국거래소, KRX_ID/KRX_PW 필요). `roe_trailing_pct`는 EPS÷BPS 근사치.
+- `disclosures.json` — 최근 3일 DART 공시 (장 마감 뒤, GitHub Secrets `DART_API_KEY` 필요).
