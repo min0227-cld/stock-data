@@ -30,19 +30,22 @@ res["flows"] = {}
 frm = ymd(today - dt.timedelta(days=45))
 for mkt, label in (("KOSPI", "코스피"), ("KOSDAQ", "코스닥")):
     try:
-        df = stock.get_market_trading_value_by_date(frm, ymd(today), mkt, detail=True)
-        if df is None or df.empty:
+        base = stock.get_market_trading_value_by_date(frm, ymd(today), mkt)
+        time.sleep(0.5)
+        det = stock.get_market_trading_value_by_date(frm, ymd(today), mkt, detail=True)
+        if base is None or base.empty:
             raise ValueError("데이터 없음")
-        df = df[(df != 0).any(axis=1)]  # 휴장일 0 줄 제거
-        item = {"date": df.index[-1].strftime("%Y-%m-%d")}
-        cols = {"외국인": ["외국인", "외국인합계"], "기관": ["기관합계"], "개인": ["개인"], "연기금": ["연기금", "연기금 등"]}
-        for key, cands in cols.items():
-            col = next((c for c in cands if c in df.columns), None)
+        base = base[(base != 0).any(axis=1)]  # 휴장일 0 줄 제거
+        item = {"date": base.index[-1].strftime("%Y-%m-%d")}
+        series = {"외국인": base.get("외국인합계"), "기관": base.get("기관합계"), "개인": base.get("개인")}
+        if det is not None and not det.empty and "연기금" in det.columns:
+            series["연기금"] = det["연기금"].reindex(base.index)
+        for key, col in series.items():
             if col is None:
                 continue
-            s = [float(x) for x in df[col]]
-            item[key] = {"today": round(s[-1] / EOK), "sum5": round(sum(s[-5:]) / EOK),
-                         "sum20": round(sum(s[-20:]) / EOK), "streak": streak(s)}
+            v = [float(x) for x in col.fillna(0)]
+            item[key] = {"today": round(v[-1] / EOK), "sum5": round(sum(v[-5:]) / EOK),
+                         "sum20": round(sum(v[-20:]) / EOK), "streak": streak(v)}
         res["flows"][label] = item
     except Exception as e:
         res["errors"].append(f"수급 {label}: {str(e)[:150]}")
@@ -65,42 +68,52 @@ for inv in ("외국인", "기관합계"):
 # ---- 3. 업종·테마 지수 등락률 ----
 SKIP = re.compile(r"^코스피$|^코스닥$|코스피 ?\d+$|코스닥 ?\d+$|대형주|중형주|소형주|중소형|레버리지|인버스|선물|배당|가치|성장|동일가중|TR$|커버드콜|ESG|변동성|채권|달러|\(.*\)")
 
-def closes(market, d):
-    df = stock.get_index_price_change(d, d, market)
-    if df is None or df.empty or float(df["종가"].abs().sum()) == 0:
-        return None
-    return {str(k): float(v) for k, v in df["종가"].items()}
+import csv as _csv
+days = [r["Date"][:10] for r in _csv.DictReader(open(ROOT / "data" / "KS11.csv", encoding="utf-8"))]
+ks_chg = next((x.get("chg_pct") for x in json.load(open(ROOT / "summary.json", encoding="utf-8"))["stocks"] if x["code"] == "KS11"), None)
+d_now, d_prev = days[-1].replace("-", ""), days[-2].replace("-", "")
+res["sectors"] = {"check": {"date": days[-1], "kospi_chg_from_summary": ks_chg}}
 
-def last_two(market):
-    got, d = [], today
-    for _ in range(12):
-        c = closes(market, ymd(d))
-        if c:
-            got.append((d, c))
-            if len(got) == 2:
-                break
-        d -= dt.timedelta(days=1)
-        time.sleep(0.3)
-    return got
+def pct_table(market):
+    """후보 기간을 시도해 '코스피' 행 등락률이 summary 의 코스피 등락률과 맞는 쪽을 씀"""
+    tried = []
+    for frm_, to_ in ((d_now, d_now), (d_prev, d_now)):
+        try:
+            df = stock.get_index_price_change(frm_, to_, market)
+        except Exception as e:
+            tried.append(f"{frm_}-{to_}: {str(e)[:80]}")
+            continue
+        if df is None or df.empty:
+            tried.append(f"{frm_}-{to_}: 빈 결과")
+            continue
+        if market == "KOSPI" and ks_chg is not None and "코스피" in df.index:
+            got = float(df.loc["코스피", "등락률"])
+            tried.append(f"{frm_}-{to_}: 코스피 {got:.2f} vs {ks_chg}")
+            if abs(got - ks_chg) > 0.1:
+                continue
+        return df, f"{frm_}-{to_}", tried
+    raise ValueError("; ".join(tried))
 
-res["sectors"] = {}
+window = None
 for market, label in (("KOSPI", "코스피 업종"), ("테마", "KRX 테마")):
     try:
-        two = last_two(market)
-        if len(two) < 2:
-            raise ValueError("이틀치 데이터 없음")
-        (d1, now), (_, prev) = two
-        rows = []
-        for name, close in now.items():
-            if SKIP.search(name) or name not in prev or not prev[name]:
-                continue
-            rows.append({"name": name, "chg_pct": round((close / prev[name] - 1) * 100, 2)})
+        if window and market != "KOSPI":
+            f_, t_ = window.split("-")
+            df = stock.get_index_price_change(f_, t_, market)
+            used, tried = window, []
+        else:
+            df, used, tried = pct_table(market)
+            window = used
+        rows = [{"name": str(n), "chg_pct": round(float(r["등락률"]), 2)}
+                for n, r in df.iterrows() if not SKIP.search(str(n))]
         rows.sort(key=lambda x: x["chg_pct"], reverse=True)
-        res["sectors"][label] = {"date": d1.isoformat(), "all": rows}
+        res["sectors"][label] = {"date": days[-1], "window": used, "all": rows}
+        res["sectors"]["check"]["tried"] = tried or res["sectors"]["check"].get("tried")
     except Exception as e:
-        res["errors"].append(f"{label}: {str(e)[:150]}")
+        res["errors"].append(f"{label}: {str(e)[:300]}")
+    time.sleep(0.5)
 
 json.dump(res, open(ROOT / "market.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 print(json.dumps({k: v for k, v in res.items() if k != "sectors"}, ensure_ascii=False)[:1500])
 for k, v in res.get("sectors", {}).items():
-    print(k, v["date"], v["all"][:3], v["all"][-3:])
+    print(k, v if k == "check" else (v["window"], v["all"][:3], v["all"][-3:]))
