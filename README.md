@@ -11,3 +11,4 @@
 - `watch.csv` — 내가 정하는 알림 조건. `code,조건,값,메모` / 조건: 가격이하, 가격이상, 고점대비이하, RSI이하, 224선근처. 설명은 `alerts.py` 맨 위.
 - `fundamentals.json` — PER·PBR·BPS·EPS·배당수익률 (장 마감 뒤, 한국거래소, KRX_ID/KRX_PW 필요). `roe_trailing_pct`는 EPS÷BPS 근사치.
 - `disclosures.json` — 최근 3일 DART 공시 (장 마감 뒤, GitHub Secrets `DART_API_KEY` 필요).
+- `market.json` — 코스피·코스닥 투자자별 순매수(외국인·기관·개인·연기금), 외국인·기관 순매수 상위 5, 코스피 업종·KRX 테마 지수 등락률 (장 마감 뒤, KRX 로그인).
