@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-05 08:29 KST",
+ "updated": "2026-12-05 09:21 KST",
  "days": 3,
  "items": [],
- "error": "DART_API_KEY 없음 (GitHub Secrets에 추가 필요)"
+ "error": "<urlopen error timed out>"
 }
