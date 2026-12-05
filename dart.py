@@ -20,8 +20,17 @@ res = {"updated": now.strftime("%Y-%m-%d %H:%M KST"), "days": DAYS, "items": []}
 
 def fetch(params):
     url = "https://opendart.fss.or.kr/api/list.json?" + urllib.parse.urlencode(params)
-    with urllib.request.urlopen(url, timeout=30) as r:
-        return json.loads(r.read().decode("utf-8"))
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (stock-data personal collector)"})
+    last = None
+    for attempt in range(3):  # 해외 서버에서 느릴 수 있어 3번까지 재시도
+        try:
+            with urllib.request.urlopen(req, timeout=60) as r:
+                return json.loads(r.read().decode("utf-8"))
+        except Exception as e:
+            last = e
+            print(f"재시도 {attempt + 1}: {e}")
+            time.sleep(5)
+    raise last
 
 if not KEY:
     res["error"] = "DART_API_KEY 없음 (GitHub Secrets에 추가 필요)"
