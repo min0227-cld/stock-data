@@ -42,6 +42,14 @@ jobs:
           KRX_ID: ${{ secrets.KRX_ID }}
           KRX_PW: ${{ secrets.KRX_PW }}
         run: python market.py
+      - name: 시총 대비 수급 스크리너 (장 마감 뒤와 수동 실행 때만)
+        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '40 6 * * 1-5' || github.event.schedule == '40 8 * * 1-5'
+        continue-on-error: true
+        timeout-minutes: 10
+        env:
+          KRX_ID: ${{ secrets.KRX_ID }}
+          KRX_PW: ${{ secrets.KRX_PW }}
+        run: python screener.py
       - name: 공시 (장 마감 뒤와 수동 실행 때만, DART_API_KEY 필요)
         if: github.event_name == 'workflow_dispatch' || github.event.schedule == '40 6 * * 1-5' || github.event.schedule == '40 8 * * 1-5'
         continue-on-error: true
@@ -52,6 +60,6 @@ jobs:
         run: |
           git config user.name "stock-data-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data summary.json alerts.json watch.csv flows.json fundamentals.json disclosures.json market.json 2>/dev/null || git add data summary.json
+          git add data summary.json alerts.json watch.csv flows.json fundamentals.json disclosures.json market.json screener.json 2>/dev/null || git add data summary.json
           git diff --cached --quiet || git commit -m "data $(TZ=Asia/Seoul date +'%Y-%m-%d %H:%M')"
           git push

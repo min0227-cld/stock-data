@@ -12,3 +12,4 @@
 - `fundamentals.json` — PER·PBR·BPS·EPS·배당수익률 (장 마감 뒤, 한국거래소, KRX_ID/KRX_PW 필요). `roe_trailing_pct`는 EPS÷BPS 근사치.
 - `disclosures.json` — 최근 3일 DART 공시 (장 마감 뒤, GitHub Secrets `DART_API_KEY` 필요).
 - `market.json` — 코스피·코스닥 투자자별 순매수(외국인·기관·개인·연기금), 외국인·기관 순매수 상위 5, 코스피 업종·KRX 테마 지수 등락률 (장 마감 뒤, KRX 로그인).
+- `screener.json` — 시총 3,000억 이상 전 종목의 외국인·기관 5일/20일 순매수 ÷ 시총, 연속 일수, 20일 누적 우상향 여부. strong = 5일+ 연속 순매수 & 누적 우상향 (장 마감 뒤).
