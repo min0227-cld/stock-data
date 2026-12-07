@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-06 14:27 KST",
+ "updated": "2026-12-07 17:22 KST",
  "min_cap_eok": 3000,
  "errors": [],
- "date": "2026-12-04",
+ "date": "2026-12-07",
  "window": {
-  "from": "20261109",
-  "to": "20261204"
+  "from": "20261110",
+  "to": "20261207"
  },
  "universe": 641,
  "top_pct": {
@@ -13,223 +13,223 @@
    {
     "code": "290550",
     "name": "디케이티",
-    "cap_eok": 6200,
-    "net5": 298,
-    "net20": 254,
-    "pct5": 4.81,
-    "pct20": 4.1,
-    "streak": 5,
-    "rising": true
-   },
-   {
-    "code": "356680",
-    "name": "엑스게이트",
-    "cap_eok": 9048,
-    "net5": 364,
-    "net20": 408,
-    "pct5": 4.03,
-    "pct20": 4.51,
-    "streak": 4,
-    "rising": true
-   },
-   {
-    "code": "456010",
-    "name": "아이씨티케이",
-    "cap_eok": 4940,
-    "net5": 160,
-    "net20": 176,
-    "pct5": 3.24,
-    "pct20": 3.56,
-    "streak": -2,
+    "cap_eok": 5780,
+    "net5": 324,
+    "net20": 284,
+    "pct5": 5.61,
+    "pct20": 4.92,
+    "streak": 6,
     "rising": true
    },
    {
     "code": "060720",
     "name": "KH바텍",
-    "cap_eok": 3874,
-    "net5": 123,
-    "net20": 143,
-    "pct5": 3.17,
-    "pct20": 3.68,
-    "streak": 4,
-    "rising": true
-   },
-   {
-    "code": "204620",
-    "name": "글로벌텍스프리",
-    "cap_eok": 4568,
-    "net5": 103,
-    "net20": 267,
-    "pct5": 2.26,
-    "pct20": 5.84,
-    "streak": 1,
+    "cap_eok": 3590,
+    "net5": 118,
+    "net20": 134,
+    "pct5": 3.3,
+    "pct20": 3.73,
+    "streak": -1,
     "rising": true
    },
    {
     "code": "073490",
     "name": "LIG아큐버",
-    "cap_eok": 3304,
-    "net5": 64,
-    "net20": 110,
-    "pct5": 1.94,
-    "pct20": 3.34,
+    "cap_eok": 3323,
+    "net5": 101,
+    "net20": 127,
+    "pct5": 3.03,
+    "pct20": 3.84,
+    "streak": 2,
+    "rising": true
+   },
+   {
+    "code": "456010",
+    "name": "아이씨티케이",
+    "cap_eok": 5790,
+    "net5": 164,
+    "net20": 199,
+    "pct5": 2.84,
+    "pct20": 3.44,
     "streak": 1,
     "rising": true
    },
    {
     "code": "218410",
     "name": "RFHIC",
-    "cap_eok": 17435,
-    "net5": 318,
-    "net20": -344,
-    "pct5": 1.82,
-    "pct20": -1.97,
-    "streak": 4,
+    "cap_eok": 17249,
+    "net5": 369,
+    "net20": -267,
+    "pct5": 2.14,
+    "pct20": -1.55,
+    "streak": 5,
     "rising": false
    },
    {
-    "code": "476830",
-    "name": "알지노믹스",
-    "cap_eok": 8272,
-    "net5": 147,
-    "net20": 184,
-    "pct5": 1.78,
-    "pct20": 2.22,
-    "streak": 5,
+    "code": "356680",
+    "name": "엑스게이트",
+    "cap_eok": 9705,
+    "net5": 204,
+    "net20": 218,
+    "pct5": 2.1,
+    "pct20": 2.24,
+    "streak": -1,
     "rising": true
    },
    {
     "code": "491000",
     "name": "리브스메드",
-    "cap_eok": 11971,
-    "net5": 212,
+    "cap_eok": 11693,
+    "net5": 207,
     "net20": 318,
     "pct5": 1.77,
-    "pct20": 2.65,
-    "streak": 7,
+    "pct20": 2.72,
+    "streak": 8,
     "rising": true
    },
    {
-    "code": "144960",
-    "name": "뉴파워프라즈마",
-    "cap_eok": 4426,
-    "net5": 75,
-    "net20": -42,
-    "pct5": 1.69,
-    "pct20": -0.95,
-    "streak": 8,
+    "code": "126340",
+    "name": "비나텍",
+    "cap_eok": 7468,
+    "net5": 132,
+    "net20": -5,
+    "pct5": 1.76,
+    "pct20": -0.07,
+    "streak": 3,
     "rising": false
+   },
+   {
+    "code": "108490",
+    "name": "로보티즈",
+    "cap_eok": 39172,
+    "net5": 657,
+    "net20": 567,
+    "pct5": 1.68,
+    "pct20": 1.45,
+    "streak": 5,
+    "rising": true
+   },
+   {
+    "code": "347700",
+    "name": "스피어",
+    "cap_eok": 11651,
+    "net5": 193,
+    "net20": 233,
+    "pct5": 1.66,
+    "pct20": 2.0,
+    "streak": 1,
+    "rising": true
    }
   ],
   "기관": [
    {
-    "code": "170920",
-    "name": "엘티씨",
-    "cap_eok": 4162,
-    "net5": 148,
-    "net20": 130,
-    "pct5": 3.55,
-    "pct20": 3.13,
-    "streak": 7,
+    "code": "356680",
+    "name": "엑스게이트",
+    "cap_eok": 9705,
+    "net5": 321,
+    "net20": 354,
+    "pct5": 3.31,
+    "pct20": 3.65,
+    "streak": 6,
+    "rising": true
+   },
+   {
+    "code": "456010",
+    "name": "아이씨티케이",
+    "cap_eok": 5790,
+    "net5": 170,
+    "net20": 161,
+    "pct5": 2.94,
+    "pct20": 2.79,
+    "streak": 3,
+    "rising": true
+   },
+   {
+    "code": "203650",
+    "name": "드림시큐리티",
+    "cap_eok": 3860,
+    "net5": 83,
+    "net20": 83,
+    "pct5": 2.14,
+    "pct20": 2.14,
+    "streak": 1,
     "rising": true
    },
    {
     "code": "121600",
     "name": "나노신소재",
-    "cap_eok": 9197,
-    "net5": 281,
-    "net20": 472,
-    "pct5": 3.06,
-    "pct20": 5.14,
-    "streak": 2,
+    "cap_eok": 8645,
+    "net5": 170,
+    "net20": 421,
+    "pct5": 1.97,
+    "pct20": 4.87,
+    "streak": -1,
     "rising": true
    },
    {
-    "code": "356680",
-    "name": "엑스게이트",
-    "cap_eok": 9048,
-    "net5": 225,
-    "net20": 225,
-    "pct5": 2.49,
-    "pct20": 2.49,
+    "code": "170920",
+    "name": "엘티씨",
+    "cap_eok": 3840,
+    "net5": 75,
+    "net20": 159,
+    "pct5": 1.95,
+    "pct20": 4.13,
+    "streak": 8,
+    "rising": true
+   },
+   {
+    "code": "001820",
+    "name": "삼화콘덴서",
+    "cap_eok": 8836,
+    "net5": 167,
+    "net20": 129,
+    "pct5": 1.89,
+    "pct20": 1.46,
+    "streak": 4,
+    "rising": true
+   },
+   {
+    "code": "053300",
+    "name": "한국정보인증",
+    "cap_eok": 4328,
+    "net5": 79,
+    "net20": 101,
+    "pct5": 1.81,
+    "pct20": 2.34,
     "streak": 5,
     "rising": true
    },
    {
     "code": "064290",
     "name": "인텍플러스",
-    "cap_eok": 5891,
-    "net5": 137,
-    "net20": 162,
-    "pct5": 2.32,
-    "pct20": 2.74,
-    "streak": 5,
-    "rising": true
-   },
-   {
-    "code": "092870",
-    "name": "엑시콘",
-    "cap_eok": 8353,
-    "net5": 189,
-    "net20": 200,
-    "pct5": 2.26,
-    "pct20": 2.39,
-    "streak": 5,
-    "rising": true
-   },
-   {
-    "code": "456010",
-    "name": "아이씨티케이",
-    "cap_eok": 4940,
-    "net5": 103,
-    "net20": 105,
-    "pct5": 2.09,
-    "pct20": 2.13,
-    "streak": 2,
-    "rising": true
-   },
-   {
-    "code": "073490",
-    "name": "LIG아큐버",
-    "cap_eok": 3304,
-    "net5": 63,
-    "net20": 108,
-    "pct5": 1.91,
-    "pct20": 3.26,
-    "streak": -1,
+    "cap_eok": 5637,
+    "net5": 97,
+    "net20": 161,
+    "pct5": 1.71,
+    "pct20": 2.85,
+    "streak": 6,
     "rising": true
    },
    {
     "code": "263860",
     "name": "지니언스",
-    "cap_eok": 4939,
-    "net5": 85,
-    "net20": 276,
-    "pct5": 1.72,
-    "pct20": 5.59,
-    "streak": 3,
+    "cap_eok": 6419,
+    "net5": 108,
+    "net20": 366,
+    "pct5": 1.68,
+    "pct20": 5.7,
+    "streak": 4,
     "rising": true
    },
    {
-    "code": "456160",
-    "name": "지투지바이오",
-    "cap_eok": 8665,
-    "net5": 139,
-    "net20": 527,
-    "pct5": 1.6,
-    "pct20": 6.09,
-    "streak": 2,
-    "rising": true
-   },
-   {
-    "code": "001820",
-    "name": "삼화콘덴서",
-    "cap_eok": 8815,
-    "net5": 136,
-    "net20": 100,
-    "pct5": 1.54,
-    "pct20": 1.14,
-    "streak": 3,
+    "code": "006340",
+    "name": "대원전선",
+    "cap_eok": 8767,
+    "net5": 142,
+    "net20": 127,
+    "pct5": 1.62,
+    "pct20": 1.44,
+    "streak": 5,
     "rising": true
    }
   ]
@@ -239,111 +239,111 @@
    {
     "code": "005930",
     "name": "삼성전자",
-    "cap_eok": 11037774,
-    "net5": 18638,
-    "net20": 11115,
-    "pct5": 0.17,
+    "cap_eok": 10844847,
+    "net5": 7530,
+    "net20": 10580,
+    "pct5": 0.07,
     "pct20": 0.1,
-    "streak": -1,
-    "rising": true
-   },
-   {
-    "code": "000660",
-    "name": "SK하이닉스",
-    "cap_eok": 8856193,
-    "net5": 11396,
-    "net20": -9480,
-    "pct5": 0.13,
-    "pct20": -0.11,
     "streak": -2,
-    "rising": false
-   },
-   {
-    "code": "009150",
-    "name": "삼성전기",
-    "cap_eok": 720794,
-    "net5": 5300,
-    "net20": 2332,
-    "pct5": 0.74,
-    "pct20": 0.32,
-    "streak": -1,
     "rising": true
    },
    {
     "code": "005935",
     "name": "삼성전자우",
-    "cap_eok": 1251699,
-    "net5": 2364,
-    "net20": 1444,
-    "pct5": 0.19,
-    "pct20": 0.12,
-    "streak": 4,
+    "cap_eok": 1235652,
+    "net5": 2263,
+    "net20": 991,
+    "pct5": 0.18,
+    "pct20": 0.08,
+    "streak": -1,
+    "rising": true
+   },
+   {
+    "code": "009150",
+    "name": "삼성전기",
+    "cap_eok": 716313,
+    "net5": 2040,
+    "net20": 1726,
+    "pct5": 0.28,
+    "pct20": 0.24,
+    "streak": -2,
     "rising": true
    },
    {
     "code": "068270",
     "name": "셀트리온",
-    "cap_eok": 506042,
-    "net5": 1369,
-    "net20": 2261,
-    "pct5": 0.27,
-    "pct20": 0.45,
-    "streak": 6,
+    "cap_eok": 504881,
+    "net5": 1267,
+    "net20": 2446,
+    "pct5": 0.25,
+    "pct20": 0.48,
+    "streak": 7,
     "rising": true
    },
    {
-    "code": "298040",
-    "name": "효성중공업",
-    "cap_eok": 202063,
-    "net5": 908,
-    "net20": 1808,
-    "pct5": 0.45,
-    "pct20": 0.89,
+    "code": "006400",
+    "name": "삼성SDI",
+    "cap_eok": 355785,
+    "net5": 667,
+    "net20": 1304,
+    "pct5": 0.19,
+    "pct20": 0.37,
     "streak": 7,
+    "rising": true
+   },
+   {
+    "code": "108490",
+    "name": "로보티즈",
+    "cap_eok": 39172,
+    "net5": 657,
+    "net20": 567,
+    "pct5": 1.68,
+    "pct20": 1.45,
+    "streak": 5,
+    "rising": true
+   },
+   {
+    "code": "011200",
+    "name": "HMM",
+    "cap_eok": 231093,
+    "net5": 607,
+    "net20": 1316,
+    "pct5": 0.26,
+    "pct20": 0.57,
+    "streak": 18,
     "rising": true
    },
    {
     "code": "000270",
     "name": "기아",
-    "cap_eok": 382214,
-    "net5": 748,
-    "net20": -174,
-    "pct5": 0.2,
-    "pct20": -0.05,
-    "streak": 1,
-    "rising": false
-   },
-   {
-    "code": "006400",
-    "name": "삼성SDI",
-    "cap_eok": 363441,
-    "net5": 647,
-    "net20": 432,
-    "pct5": 0.18,
-    "pct20": 0.12,
-    "streak": 6,
+    "cap_eok": 390413,
+    "net5": 596,
+    "net20": 117,
+    "pct5": 0.15,
+    "pct20": 0.03,
+    "streak": 2,
     "rising": true
    },
    {
     "code": "028050",
     "name": "삼성E&A",
-    "cap_eok": 129752,
-    "net5": 615,
-    "net20": -631,
-    "pct5": 0.47,
-    "pct20": -0.49,
-    "streak": 1,
+    "cap_eok": 132104,
+    "net5": 504,
+    "net20": -558,
+    "pct5": 0.38,
+    "pct20": -0.42,
+    "streak": -1,
     "rising": false
    },
    {
-    "code": "108490",
-    "name": "로보티즈",
-    "cap_eok": 38952,
-    "net5": 600,
-    "net20": 508,
-    "pct5": 1.54,
-    "pct20": 1.3,
-    "streak": 4,
+    "code": "105560",
+    "name": "KB금융",
+    "cap_eok": 529549,
+    "net5": 457,
+    "net20": 610,
+    "pct5": 0.09,
+    "pct20": 0.12,
+    "streak": -1,
     "rising": true
    }
   ],
@@ -351,111 +351,111 @@
    {
     "code": "005930",
     "name": "삼성전자",
-    "cap_eok": 11037774,
-    "net5": 4144,
-    "net20": 11574,
-    "pct5": 0.04,
-    "pct20": 0.1,
-    "streak": 3,
+    "cap_eok": 10844847,
+    "net5": 5780,
+    "net20": 8282,
+    "pct5": 0.05,
+    "pct20": 0.08,
+    "streak": -1,
     "rising": true
    },
    {
     "code": "402340",
     "name": "SK스퀘어",
-    "cap_eok": 1046157,
-    "net5": 3149,
-    "net20": 938,
-    "pct5": 0.3,
-    "pct20": 0.09,
-    "streak": 2,
+    "cap_eok": 1011857,
+    "net5": 2002,
+    "net20": 628,
+    "pct5": 0.2,
+    "pct20": 0.06,
+    "streak": -1,
     "rising": true
    },
    {
     "code": "009150",
     "name": "삼성전기",
-    "cap_eok": 720794,
-    "net5": 2308,
-    "net20": 1100,
-    "pct5": 0.32,
+    "cap_eok": 716313,
+    "net5": 1335,
+    "net20": 1093,
+    "pct5": 0.19,
     "pct20": 0.15,
-    "streak": -1,
+    "streak": -2,
     "rising": true
    },
    {
     "code": "010120",
     "name": "LS ELECTRIC",
-    "cap_eok": 233550,
-    "net5": 1012,
-    "net20": 1021,
-    "pct5": 0.43,
-    "pct20": 0.44,
+    "cap_eok": 229500,
+    "net5": 1077,
+    "net20": 1095,
+    "pct5": 0.47,
+    "pct20": 0.48,
+    "streak": 6,
+    "rising": true
+   },
+   {
+    "code": "018260",
+    "name": "삼성에스디에스",
+    "cap_eok": 202730,
+    "net5": 985,
+    "net20": 1356,
+    "pct5": 0.49,
+    "pct20": 0.67,
     "streak": 5,
-    "rising": true
-   },
-   {
-    "code": "000150",
-    "name": "두산",
-    "cap_eok": 93682,
-    "net5": 980,
-    "net20": 1077,
-    "pct5": 1.05,
-    "pct20": 1.15,
-    "streak": -1,
-    "rising": true
-   },
-   {
-    "code": "032830",
-    "name": "삼성생명",
-    "cap_eok": 542000,
-    "net5": 798,
-    "net20": 1922,
-    "pct5": 0.15,
-    "pct20": 0.35,
-    "streak": 7,
     "rising": true
    },
    {
     "code": "079550",
     "name": "LIG디펜스앤에어로스페이스",
-    "cap_eok": 99440,
-    "net5": 790,
-    "net20": 598,
-    "pct5": 0.79,
-    "pct20": 0.6,
-    "streak": 1,
-    "rising": true
-   },
-   {
-    "code": "039490",
-    "name": "키움증권",
-    "cap_eok": 58358,
-    "net5": 761,
-    "net20": 1708,
-    "pct5": 1.3,
-    "pct20": 2.93,
+    "cap_eok": 95590,
+    "net5": 811,
+    "net20": 906,
+    "pct5": 0.85,
+    "pct20": 0.95,
     "streak": -1,
     "rising": true
    },
    {
-    "code": "006800",
-    "name": "미래에셋증권",
-    "cap_eok": 139285,
-    "net5": 718,
-    "net20": 992,
-    "pct5": 0.52,
-    "pct20": 0.71,
-    "streak": 10,
-    "rising": true
-   },
-   {
-    "code": "298040",
-    "name": "효성중공업",
-    "cap_eok": 202063,
-    "net5": 618,
-    "net20": 854,
-    "pct5": 0.31,
+    "code": "034730",
+    "name": "SK",
+    "cap_eok": 421966,
+    "net5": 772,
+    "net20": 1756,
+    "pct5": 0.18,
     "pct20": 0.42,
-    "streak": -1,
+    "streak": 8,
+    "rising": true
+   },
+   {
+    "code": "064400",
+    "name": "LG씨엔에스",
+    "cap_eok": 83322,
+    "net5": 771,
+    "net20": 857,
+    "pct5": 0.93,
+    "pct20": 1.03,
+    "streak": 3,
+    "rising": true
+   },
+   {
+    "code": "032830",
+    "name": "삼성생명",
+    "cap_eok": 541000,
+    "net5": 717,
+    "net20": 1933,
+    "pct5": 0.13,
+    "pct20": 0.36,
+    "streak": 8,
+    "rising": true
+   },
+   {
+    "code": "000150",
+    "name": "두산",
+    "cap_eok": 90550,
+    "net5": 684,
+    "net20": 1158,
+    "pct5": 0.75,
+    "pct20": 1.28,
+    "streak": -2,
     "rising": true
    }
   ]
@@ -463,58 +463,58 @@
  "sell_pct": {
   "외국인": [
    {
-    "code": "263860",
-    "name": "지니언스",
-    "cap_eok": 4939,
-    "net5": -121,
-    "net20": -453,
-    "pct5": -2.44,
-    "pct20": -9.17,
-    "streak": -2,
-    "rising": false
-   },
-   {
     "code": "006340",
     "name": "대원전선",
-    "cap_eok": 8343,
-    "net5": -199,
-    "net20": -113,
-    "pct5": -2.39,
-    "pct20": -1.35,
-    "streak": 1,
-    "rising": false
-   },
-   {
-    "code": "0158S0",
-    "name": "엘리스",
-    "cap_eok": 6032,
-    "net5": -112,
-    "net20": -115,
-    "pct5": -1.85,
-    "pct20": -1.91,
+    "cap_eok": 8767,
+    "net5": -251,
+    "net20": -145,
+    "pct5": -2.86,
+    "pct20": -1.65,
     "streak": -1,
     "rising": false
    },
    {
-    "code": "032350",
-    "name": "롯데관광개발",
-    "cap_eok": 6960,
-    "net5": -120,
-    "net20": -160,
-    "pct5": -1.73,
-    "pct20": -2.3,
-    "streak": -4,
+    "code": "263860",
+    "name": "지니언스",
+    "cap_eok": 6419,
+    "net5": -165,
+    "net20": -447,
+    "pct5": -2.57,
+    "pct20": -6.97,
+    "streak": -3,
+    "rising": false
+   },
+   {
+    "code": "089970",
+    "name": "브이엠",
+    "cap_eok": 9770,
+    "net5": -217,
+    "net20": -414,
+    "pct5": -2.22,
+    "pct20": -4.24,
+    "streak": -3,
     "rising": false
    },
    {
     "code": "052400",
     "name": "코나아이",
-    "cap_eok": 5128,
-    "net5": -88,
-    "net20": -58,
-    "pct5": -1.71,
-    "pct20": -1.14,
-    "streak": -3,
+    "cap_eok": 5853,
+    "net5": -112,
+    "net20": -80,
+    "pct5": -1.92,
+    "pct20": -1.37,
+    "streak": -4,
+    "rising": false
+   },
+   {
+    "code": "030520",
+    "name": "한컴",
+    "cap_eok": 4280,
+    "net5": -82,
+    "net20": -51,
+    "pct5": -1.91,
+    "pct20": -1.18,
+    "streak": -2,
     "rising": false
    }
   ],
@@ -522,56 +522,56 @@
    {
     "code": "089970",
     "name": "브이엠",
-    "cap_eok": 10927,
-    "net5": -479,
-    "net20": -277,
-    "pct5": -4.39,
-    "pct20": -2.53,
-    "streak": 1,
+    "cap_eok": 9770,
+    "net5": -496,
+    "net20": -326,
+    "pct5": -5.07,
+    "pct20": -3.34,
+    "streak": -1,
     "rising": false
    },
    {
     "code": "290550",
     "name": "디케이티",
-    "cap_eok": 6200,
-    "net5": -231,
-    "net20": 109,
-    "pct5": -3.73,
-    "pct20": 1.76,
-    "streak": -5,
+    "cap_eok": 5780,
+    "net5": -198,
+    "net20": 90,
+    "pct5": -3.42,
+    "pct20": 1.56,
+    "streak": -6,
     "rising": false
    },
    {
     "code": "108490",
     "name": "로보티즈",
-    "cap_eok": 38952,
-    "net5": -1033,
-    "net20": 450,
-    "pct5": -2.65,
-    "pct20": 1.15,
-    "streak": -5,
-    "rising": true
+    "cap_eok": 39172,
+    "net5": -950,
+    "net20": 436,
+    "pct5": -2.43,
+    "pct20": 1.11,
+    "streak": -6,
+    "rising": false
    },
    {
     "code": "034230",
     "name": "파라다이스",
-    "cap_eok": 8874,
-    "net5": -233,
-    "net20": 51,
-    "pct5": -2.62,
-    "pct20": 0.58,
-    "streak": -5,
+    "cap_eok": 8920,
+    "net5": -209,
+    "net20": 39,
+    "pct5": -2.35,
+    "pct20": 0.44,
+    "streak": -6,
     "rising": false
    },
    {
     "code": "032350",
     "name": "롯데관광개발",
-    "cap_eok": 6960,
-    "net5": -137,
-    "net20": -115,
-    "pct5": -1.97,
-    "pct20": -1.65,
-    "streak": -5,
+    "cap_eok": 7008,
+    "net5": -134,
+    "net20": -134,
+    "pct5": -1.91,
+    "pct20": -1.91,
+    "streak": -6,
     "rising": false
    }
   ]
@@ -580,119 +580,191 @@
   {
    "code": "290550",
    "name": "디케이티",
-   "cap_eok": 6200,
+   "cap_eok": 5780,
    "by": [
     "외국인"
    ],
    "외국인": {
-    "net5": 298,
-    "net20": 254,
-    "pct5": 4.81,
-    "pct20": 4.1,
-    "streak": 5,
+    "net5": 324,
+    "net20": 284,
+    "pct5": 5.61,
+    "pct20": 4.92,
+    "streak": 6,
     "rising": true
    },
    "기관": {
-    "net5": -231,
-    "net20": 109,
-    "pct5": -3.73,
-    "pct20": 1.76,
-    "streak": -5,
+    "net5": -198,
+    "net20": 90,
+    "pct5": -3.42,
+    "pct20": 1.56,
+    "streak": -6,
     "rising": false
-   }
-  },
-  {
-   "code": "170920",
-   "name": "엘티씨",
-   "cap_eok": 4162,
-   "by": [
-    "기관"
-   ],
-   "외국인": {
-    "net5": 52,
-    "net20": 42,
-    "pct5": 1.25,
-    "pct20": 1.0,
-    "streak": 3,
-    "rising": true
-   },
-   "기관": {
-    "net5": 148,
-    "net20": 130,
-    "pct5": 3.55,
-    "pct20": 3.13,
-    "streak": 7,
-    "rising": true
    }
   },
   {
    "code": "356680",
    "name": "엑스게이트",
-   "cap_eok": 9048,
+   "cap_eok": 9705,
    "by": [
     "기관"
    ],
    "외국인": {
-    "net5": 364,
-    "net20": 408,
-    "pct5": 4.03,
-    "pct20": 4.51,
+    "net5": 204,
+    "net20": 218,
+    "pct5": 2.1,
+    "pct20": 2.24,
+    "streak": -1,
+    "rising": true
+   },
+   "기관": {
+    "net5": 321,
+    "net20": 354,
+    "pct5": 3.31,
+    "pct20": 3.65,
+    "streak": 6,
+    "rising": true
+   }
+  },
+  {
+   "code": "170920",
+   "name": "엘티씨",
+   "cap_eok": 3840,
+   "by": [
+    "기관"
+   ],
+   "외국인": {
+    "net5": 41,
+    "net20": 11,
+    "pct5": 1.07,
+    "pct20": 0.29,
+    "streak": -1,
+    "rising": true
+   },
+   "기관": {
+    "net5": 75,
+    "net20": 159,
+    "pct5": 1.95,
+    "pct20": 4.13,
+    "streak": 8,
+    "rising": true
+   }
+  },
+  {
+   "code": "053300",
+   "name": "한국정보인증",
+   "cap_eok": 4328,
+   "by": [
+    "기관"
+   ],
+   "외국인": {
+    "net5": 8,
+    "net20": 12,
+    "pct5": 0.19,
+    "pct20": 0.27,
     "streak": 4,
     "rising": true
    },
    "기관": {
-    "net5": 225,
-    "net20": 225,
-    "pct5": 2.49,
-    "pct20": 2.49,
+    "net5": 79,
+    "net20": 101,
+    "pct5": 1.81,
+    "pct20": 2.34,
     "streak": 5,
     "rising": true
+   }
+  },
+  {
+   "code": "491000",
+   "name": "리브스메드",
+   "cap_eok": 11693,
+   "by": [
+    "외국인"
+   ],
+   "외국인": {
+    "net5": 207,
+    "net20": 318,
+    "pct5": 1.77,
+    "pct20": 2.72,
+    "streak": 8,
+    "rising": true
+   },
+   "기관": {
+    "net5": -83,
+    "net20": 8,
+    "pct5": -0.71,
+    "pct20": 0.07,
+    "streak": -5,
+    "rising": false
    }
   },
   {
    "code": "064290",
    "name": "인텍플러스",
-   "cap_eok": 5891,
+   "cap_eok": 5637,
    "by": [
     "기관"
    ],
    "외국인": {
-    "net5": 40,
-    "net20": -166,
-    "pct5": 0.68,
-    "pct20": -2.82,
-    "streak": 1,
+    "net5": 52,
+    "net20": -121,
+    "pct5": 0.92,
+    "pct20": -2.15,
+    "streak": 2,
     "rising": false
    },
    "기관": {
-    "net5": 137,
-    "net20": 162,
-    "pct5": 2.32,
-    "pct20": 2.74,
-    "streak": 5,
+    "net5": 97,
+    "net20": 161,
+    "pct5": 1.71,
+    "pct20": 2.85,
+    "streak": 6,
     "rising": true
    }
   },
   {
-   "code": "092870",
-   "name": "엑시콘",
-   "cap_eok": 8353,
+   "code": "108490",
+   "name": "로보티즈",
+   "cap_eok": 39172,
+   "by": [
+    "외국인"
+   ],
+   "외국인": {
+    "net5": 657,
+    "net20": 567,
+    "pct5": 1.68,
+    "pct20": 1.45,
+    "streak": 5,
+    "rising": true
+   },
+   "기관": {
+    "net5": -950,
+    "net20": 436,
+    "pct5": -2.43,
+    "pct20": 1.11,
+    "streak": -6,
+    "rising": false
+   }
+  },
+  {
+   "code": "006340",
+   "name": "대원전선",
+   "cap_eok": 8767,
    "by": [
     "기관"
    ],
    "외국인": {
-    "net5": 30,
-    "net20": -214,
-    "pct5": 0.36,
-    "pct20": -2.56,
-    "streak": -3,
+    "net5": -251,
+    "net20": -145,
+    "pct5": -2.86,
+    "pct20": -1.65,
+    "streak": -1,
     "rising": false
    },
    "기관": {
-    "net5": 189,
-    "net20": 200,
-    "pct5": 2.26,
-    "pct20": 2.39,
+    "net5": 142,
+    "net20": 127,
+    "pct5": 1.62,
+    "pct20": 1.44,
     "streak": 5,
     "rising": true
    }
@@ -700,384 +772,312 @@
   {
    "code": "476830",
    "name": "알지노믹스",
-   "cap_eok": 8272,
+   "cap_eok": 8004,
    "by": [
     "외국인"
    ],
    "외국인": {
-    "net5": 147,
-    "net20": 184,
-    "pct5": 1.78,
-    "pct20": 2.22,
-    "streak": 5,
-    "rising": true
-   },
-   "기관": {
-    "net5": -11,
-    "net20": 20,
-    "pct5": -0.13,
-    "pct20": 0.24,
-    "streak": -1,
-    "rising": true
-   }
-  },
-  {
-   "code": "491000",
-   "name": "리브스메드",
-   "cap_eok": 11971,
-   "by": [
-    "외국인"
-   ],
-   "외국인": {
-    "net5": 212,
-    "net20": 318,
-    "pct5": 1.77,
-    "pct20": 2.65,
-    "streak": 7,
-    "rising": true
-   },
-   "기관": {
-    "net5": -56,
-    "net20": -9,
-    "pct5": -0.47,
-    "pct20": -0.08,
-    "streak": -4,
-    "rising": false
-   }
-  },
-  {
-   "code": "281820",
-   "name": "케이씨텍",
-   "cap_eok": 19818,
-   "by": [
-    "기관"
-   ],
-   "외국인": {
-    "net5": -26,
-    "net20": -363,
-    "pct5": -0.13,
-    "pct20": -1.83,
-    "streak": 1,
-    "rising": false
-   },
-   "기관": {
-    "net5": 294,
-    "net20": 940,
-    "pct5": 1.48,
-    "pct20": 4.74,
+    "net5": 130,
+    "net20": 185,
+    "pct5": 1.62,
+    "pct20": 2.31,
     "streak": 6,
+    "rising": true
+   },
+   "기관": {
+    "net5": -28,
+    "net20": 13,
+    "pct5": -0.35,
+    "pct20": 0.16,
+    "streak": -2,
     "rising": true
    }
   },
   {
    "code": "089590",
    "name": "제주항공",
-   "cap_eok": 6693,
+   "cap_eok": 7613,
    "by": [
     "외국인"
    ],
    "외국인": {
-    "net5": 97,
-    "net20": 351,
-    "pct5": 1.45,
-    "pct20": 5.24,
-    "streak": 10,
+    "net5": 95,
+    "net20": 367,
+    "pct5": 1.25,
+    "pct20": 4.83,
+    "streak": 11,
     "rising": true
    },
    "기관": {
-    "net5": -63,
-    "net20": 5,
-    "pct5": -0.94,
-    "pct20": 0.07,
-    "streak": 1,
+    "net5": 22,
+    "net20": 57,
+    "pct5": 0.29,
+    "pct20": 0.74,
+    "streak": 2,
     "rising": false
-   }
-  },
-  {
-   "code": "078600",
-   "name": "대주전자재료",
-   "cap_eok": 15830,
-   "by": [
-    "기관"
-   ],
-   "외국인": {
-    "net5": 75,
-    "net20": -13,
-    "pct5": 0.47,
-    "pct20": -0.08,
-    "streak": 1,
-    "rising": false
-   },
-   "기관": {
-    "net5": 205,
-    "net20": 451,
-    "pct5": 1.3,
-    "pct20": 2.85,
-    "streak": 10,
-    "rising": true
-   }
-  },
-  {
-   "code": "356860",
-   "name": "티엘비",
-   "cap_eok": 10156,
-   "by": [
-    "외국인"
-   ],
-   "외국인": {
-    "net5": 130,
-    "net20": 181,
-    "pct5": 1.28,
-    "pct20": 1.79,
-    "streak": 5,
-    "rising": true
-   },
-   "기관": {
-    "net5": 63,
-    "net20": 328,
-    "pct5": 0.62,
-    "pct20": 3.23,
-    "streak": -1,
-    "rising": true
    }
   },
   {
    "code": "059090",
    "name": "미코",
-   "cap_eok": 6252,
+   "cap_eok": 6052,
    "by": [
     "외국인"
    ],
    "외국인": {
-    "net5": 74,
-    "net20": 49,
-    "pct5": 1.19,
-    "pct20": 0.79,
-    "streak": 8,
+    "net5": 71,
+    "net20": 56,
+    "pct5": 1.18,
+    "pct20": 0.92,
+    "streak": 9,
     "rising": true
    },
    "기관": {
-    "net5": -36,
-    "net20": -34,
-    "pct5": -0.58,
-    "pct20": -0.54,
+    "net5": -30,
+    "net20": -53,
+    "pct5": -0.5,
+    "pct20": -0.88,
+    "streak": -3,
+    "rising": false
+   }
+  },
+  {
+   "code": "356860",
+   "name": "티엘비",
+   "cap_eok": 9741,
+   "by": [
+    "외국인"
+   ],
+   "외국인": {
+    "net5": 115,
+    "net20": 177,
+    "pct5": 1.18,
+    "pct20": 1.81,
+    "streak": 6,
+    "rising": true
+   },
+   "기관": {
+    "net5": -44,
+    "net20": 254,
+    "pct5": -0.45,
+    "pct20": 2.61,
     "streak": -2,
     "rising": false
    }
   },
   {
-   "code": "131290",
-   "name": "티에스이",
-   "cap_eok": 18152,
+   "code": "353200",
+   "name": "대덕전자",
+   "cap_eok": 40423,
    "by": [
     "기관"
    ],
    "외국인": {
-    "net5": -162,
-    "net20": -642,
-    "pct5": -0.9,
-    "pct20": -3.54,
-    "streak": -4,
+    "net5": -5,
+    "net20": -262,
+    "pct5": -0.01,
+    "pct20": -0.65,
+    "streak": -1,
     "rising": false
    },
    "기관": {
-    "net5": 204,
-    "net20": 344,
-    "pct5": 1.12,
-    "pct20": 1.9,
-    "streak": 8,
+    "net5": 434,
+    "net20": 586,
+    "pct5": 1.07,
+    "pct20": 1.45,
+    "streak": 6,
     "rising": true
    }
   },
   {
-   "code": "353200",
-   "name": "대덕전자",
-   "cap_eok": 41214,
+   "code": "236200",
+   "name": "슈프리마",
+   "cap_eok": 4282,
+   "by": [
+    "외국인"
+   ],
+   "외국인": {
+    "net5": 44,
+    "net20": 32,
+    "pct5": 1.02,
+    "pct20": 0.74,
+    "streak": 7,
+    "rising": true
+   },
+   "기관": {
+    "net5": -41,
+    "net20": 14,
+    "pct5": -0.96,
+    "pct20": 0.34,
+    "streak": -3,
+    "rising": false
+   }
+  },
+  {
+   "code": "079370",
+   "name": "제우스",
+   "cap_eok": 3365,
    "by": [
     "기관"
    ],
    "외국인": {
-    "net5": 131,
-    "net20": -209,
-    "pct5": 0.32,
-    "pct20": -0.51,
-    "streak": 2,
+    "net5": 5,
+    "net20": -10,
+    "pct5": 0.13,
+    "pct20": -0.31,
+    "streak": -1,
     "rising": false
    },
    "기관": {
-    "net5": 460,
-    "net20": 764,
-    "pct5": 1.12,
-    "pct20": 1.85,
+    "net5": 32,
+    "net20": 49,
+    "pct5": 0.95,
+    "pct20": 1.45,
+    "streak": 12,
+    "rising": true
+   }
+  },
+  {
+   "code": "468530",
+   "name": "프로티나",
+   "cap_eok": 6519,
+   "by": [
+    "외국인"
+   ],
+   "외국인": {
+    "net5": 55,
+    "net20": 87,
+    "pct5": 0.84,
+    "pct20": 1.34,
     "streak": 5,
+    "rising": true
+   },
+   "기관": {
+    "net5": 1,
+    "net20": 153,
+    "pct5": 0.02,
+    "pct20": 2.35,
+    "streak": -1,
     "rising": true
    }
   },
   {
    "code": "103590",
    "name": "일진전기",
-   "cap_eok": 30280,
+   "cap_eok": 29994,
    "by": [
     "기관"
    ],
    "외국인": {
-    "net5": 77,
-    "net20": 246,
-    "pct5": 0.25,
-    "pct20": 0.81,
-    "streak": 1,
+    "net5": 38,
+    "net20": 190,
+    "pct5": 0.13,
+    "pct20": 0.63,
+    "streak": -1,
     "rising": true
    },
    "기관": {
-    "net5": 259,
-    "net20": 205,
-    "pct5": 0.86,
-    "pct20": 0.68,
-    "streak": 7,
-    "rising": true
-   }
-  },
-  {
-   "code": "117730",
-   "name": "티로보틱스",
-   "cap_eok": 3127,
-   "by": [
-    "외국인"
-   ],
-   "외국인": {
-    "net5": 26,
-    "net20": 36,
+    "net5": 248,
+    "net20": 238,
     "pct5": 0.83,
-    "pct20": 1.15,
-    "streak": 7,
-    "rising": true
-   },
-   "기관": {
-    "net5": 7,
-    "net20": 10,
-    "pct5": 0.22,
-    "pct20": 0.32,
-    "streak": 1,
-    "rising": true
-   }
-  },
-  {
-   "code": "029460",
-   "name": "케이씨",
-   "cap_eok": 6050,
-   "by": [
-    "기관"
-   ],
-   "외국인": {
-    "net5": 21,
-    "net20": -17,
-    "pct5": 0.34,
-    "pct20": -0.29,
-    "streak": 4,
-    "rising": false
-   },
-   "기관": {
-    "net5": 49,
-    "net20": 158,
-    "pct5": 0.81,
-    "pct20": 2.61,
-    "streak": 20,
-    "rising": true
-   }
-  },
-  {
-   "code": "079370",
-   "name": "제우스",
-   "cap_eok": 3486,
-   "by": [
-    "기관"
-   ],
-   "외국인": {
-    "net5": 7,
-    "net20": -7,
-    "pct5": 0.19,
-    "pct20": -0.21,
-    "streak": 1,
-    "rising": false
-   },
-   "기관": {
-    "net5": 28,
-    "net20": 44,
-    "pct5": 0.8,
-    "pct20": 1.27,
-    "streak": 11,
-    "rising": true
-   }
-  },
-  {
-   "code": "016360",
-   "name": "삼성증권",
-   "cap_eok": 70190,
-   "by": [
-    "기관"
-   ],
-   "외국인": {
-    "net5": -524,
-    "net20": -1257,
-    "pct5": -0.75,
-    "pct20": -1.79,
-    "streak": -16,
-    "rising": false
-   },
-   "기관": {
-    "net5": 557,
-    "net20": 1249,
-    "pct5": 0.79,
-    "pct20": 1.78,
-    "streak": 9,
+    "pct20": 0.79,
+    "streak": 8,
     "rising": true
    }
   },
   {
    "code": "214450",
    "name": "파마리서치",
-   "cap_eok": 26442,
+   "cap_eok": 26546,
    "by": [
     "외국인"
    ],
    "외국인": {
-    "net5": 200,
-    "net20": 94,
-    "pct5": 0.75,
-    "pct20": 0.36,
-    "streak": 6,
+    "net5": 221,
+    "net20": 217,
+    "pct5": 0.83,
+    "pct20": 0.82,
+    "streak": 7,
     "rising": true
    },
    "기관": {
-    "net5": -264,
-    "net20": 131,
-    "pct5": -1.0,
-    "pct20": 0.5,
+    "net5": -262,
+    "net20": 36,
+    "pct5": -0.99,
+    "pct20": 0.13,
+    "streak": -2,
+    "rising": false
+   }
+  },
+  {
+   "code": "115180",
+   "name": "큐리언트",
+   "cap_eok": 7244,
+   "by": [
+    "외국인"
+   ],
+   "외국인": {
+    "net5": 60,
+    "net20": 267,
+    "pct5": 0.82,
+    "pct20": 3.68,
+    "streak": 5,
+    "rising": true
+   },
+   "기관": {
+    "net5": 33,
+    "net20": -137,
+    "pct5": 0.46,
+    "pct20": -1.89,
+    "streak": 3,
+    "rising": false
+   }
+  },
+  {
+   "code": "053610",
+   "name": "프로텍",
+   "cap_eok": 6327,
+   "by": [
+    "기관"
+   ],
+   "외국인": {
+    "net5": -17,
+    "net20": -90,
+    "pct5": -0.27,
+    "pct20": -1.42,
     "streak": -1,
     "rising": false
+   },
+   "기관": {
+    "net5": 49,
+    "net20": 97,
+    "pct5": 0.78,
+    "pct20": 1.53,
+    "streak": 10,
+    "rising": true
    }
   }
  ],
- "strong_count": 109,
+ "strong_count": 106,
  "watchlist": {
   "005930": {
    "code": "005930",
    "name": "삼성전자",
-   "cap_eok": 11037774,
+   "cap_eok": 10844847,
    "외국인": {
-    "net5": 18638,
-    "net20": 11115,
-    "pct5": 0.17,
+    "net5": 7530,
+    "net20": 10580,
+    "pct5": 0.07,
     "pct20": 0.1,
-    "streak": -1,
+    "streak": -2,
     "rising": true
    },
    "기관": {
-    "net5": 4144,
-    "net20": 11574,
-    "pct5": 0.04,
-    "pct20": 0.1,
-    "streak": 3,
+    "net5": 5780,
+    "net20": 8282,
+    "pct5": 0.05,
+    "pct20": 0.08,
+    "streak": -1,
     "rising": true
    },
    "group": "핵심"
@@ -1085,21 +1085,21 @@
   "009150": {
    "code": "009150",
    "name": "삼성전기",
-   "cap_eok": 720794,
+   "cap_eok": 716313,
    "외국인": {
-    "net5": 5300,
-    "net20": 2332,
-    "pct5": 0.74,
-    "pct20": 0.32,
-    "streak": -1,
+    "net5": 2040,
+    "net20": 1726,
+    "pct5": 0.28,
+    "pct20": 0.24,
+    "streak": -2,
     "rising": true
    },
    "기관": {
-    "net5": 2308,
-    "net20": 1100,
-    "pct5": 0.32,
+    "net5": 1335,
+    "net20": 1093,
+    "pct5": 0.19,
     "pct20": 0.15,
-    "streak": -1,
+    "streak": -2,
     "rising": true
    },
    "group": "핵심"
@@ -1107,21 +1107,21 @@
   "006400": {
    "code": "006400",
    "name": "삼성SDI",
-   "cap_eok": 363441,
+   "cap_eok": 355785,
    "외국인": {
-    "net5": 647,
-    "net20": 432,
-    "pct5": 0.18,
-    "pct20": 0.12,
-    "streak": 6,
+    "net5": 667,
+    "net20": 1304,
+    "pct5": 0.19,
+    "pct20": 0.37,
+    "streak": 7,
     "rising": true
    },
    "기관": {
-    "net5": 66,
-    "net20": 787,
-    "pct5": 0.02,
-    "pct20": 0.22,
-    "streak": -3,
+    "net5": -301,
+    "net20": 1176,
+    "pct5": -0.08,
+    "pct20": 0.33,
+    "streak": -4,
     "rising": true
    },
    "group": "핵심"
@@ -1129,21 +1129,21 @@
   "010120": {
    "code": "010120",
    "name": "LS ELECTRIC",
-   "cap_eok": 233550,
+   "cap_eok": 229500,
    "외국인": {
-    "net5": -171,
-    "net20": 219,
-    "pct5": -0.07,
-    "pct20": 0.09,
-    "streak": -4,
-    "rising": true
+    "net5": -570,
+    "net20": -71,
+    "pct5": -0.25,
+    "pct20": -0.03,
+    "streak": -5,
+    "rising": false
    },
    "기관": {
-    "net5": 1012,
-    "net20": 1021,
-    "pct5": 0.43,
-    "pct20": 0.44,
-    "streak": 5,
+    "net5": 1077,
+    "net20": 1095,
+    "pct5": 0.47,
+    "pct20": 0.48,
+    "streak": 6,
     "rising": true
    },
    "group": "핵심"
@@ -1151,21 +1151,21 @@
   "012330": {
    "code": "012330",
    "name": "현대모비스",
-   "cap_eok": 308534,
+   "cap_eok": 308085,
    "외국인": {
-    "net5": -204,
-    "net20": -1159,
-    "pct5": -0.07,
-    "pct20": -0.38,
-    "streak": -1,
+    "net5": -129,
+    "net20": -995,
+    "pct5": -0.04,
+    "pct20": -0.32,
+    "streak": 1,
     "rising": false
    },
    "기관": {
-    "net5": -97,
-    "net20": 925,
-    "pct5": -0.03,
-    "pct20": 0.3,
-    "streak": 1,
+    "net5": -244,
+    "net20": 729,
+    "pct5": -0.08,
+    "pct20": 0.24,
+    "streak": -1,
     "rising": true
    },
    "group": "핵심"
@@ -1173,21 +1173,21 @@
   "000660": {
    "code": "000660",
    "name": "SK하이닉스",
-   "cap_eok": 8856193,
+   "cap_eok": 8721901,
    "외국인": {
-    "net5": 11396,
-    "net20": -9480,
-    "pct5": 0.13,
-    "pct20": -0.11,
-    "streak": -2,
+    "net5": -6602,
+    "net20": -12934,
+    "pct5": -0.08,
+    "pct20": -0.15,
+    "streak": -3,
     "rising": false
    },
    "기관": {
-    "net5": -21847,
-    "net20": -32856,
-    "pct5": -0.25,
-    "pct20": -0.37,
-    "streak": 1,
+    "net5": -17649,
+    "net20": -37313,
+    "pct5": -0.2,
+    "pct20": -0.43,
+    "streak": -1,
     "rising": false
    },
    "group": "놓친종목"
@@ -1195,21 +1195,21 @@
   "437730": {
    "code": "437730",
    "name": "삼현",
-   "cap_eok": 19721,
+   "cap_eok": 19494,
    "외국인": {
-    "net5": 49,
-    "net20": 97,
-    "pct5": 0.25,
-    "pct20": 0.49,
-    "streak": 2,
+    "net5": 25,
+    "net20": 89,
+    "pct5": 0.13,
+    "pct20": 0.46,
+    "streak": -1,
     "rising": true
    },
    "기관": {
-    "net5": -147,
-    "net20": 400,
-    "pct5": -0.75,
-    "pct20": 2.03,
-    "streak": -4,
+    "net5": -144,
+    "net20": 435,
+    "pct5": -0.74,
+    "pct20": 2.23,
+    "streak": 1,
     "rising": true
    },
    "group": "놓친종목"
@@ -1217,43 +1217,43 @@
   "108490": {
    "code": "108490",
    "name": "로보티즈",
-   "cap_eok": 38952,
+   "cap_eok": 39172,
    "외국인": {
-    "net5": 600,
-    "net20": 508,
-    "pct5": 1.54,
-    "pct20": 1.3,
-    "streak": 4,
+    "net5": 657,
+    "net20": 567,
+    "pct5": 1.68,
+    "pct20": 1.45,
+    "streak": 5,
     "rising": true
    },
    "기관": {
-    "net5": -1033,
-    "net20": 450,
-    "pct5": -2.65,
-    "pct20": 1.15,
-    "streak": -5,
-    "rising": true
+    "net5": -950,
+    "net20": 436,
+    "pct5": -2.43,
+    "pct20": 1.11,
+    "streak": -6,
+    "rising": false
    },
    "group": "놓친종목"
   },
   "058610": {
    "code": "058610",
    "name": "에스피지",
-   "cap_eok": 19760,
+   "cap_eok": 21312,
    "외국인": {
-    "net5": 243,
-    "net20": -60,
-    "pct5": 1.23,
-    "pct20": -0.31,
-    "streak": 5,
+    "net5": 135,
+    "net20": -115,
+    "pct5": 0.63,
+    "pct20": -0.54,
+    "streak": -1,
     "rising": false
    },
    "기관": {
-    "net5": -146,
-    "net20": 357,
-    "pct5": -0.74,
-    "pct20": 1.81,
-    "streak": -4,
+    "net5": -164,
+    "net20": 355,
+    "pct5": -0.77,
+    "pct20": 1.67,
+    "streak": 1,
     "rising": true
    },
    "group": "놓친종목"
@@ -1261,21 +1261,21 @@
   "277810": {
    "code": "277810",
    "name": "레인보우로보틱스",
-   "cap_eok": 99327,
+   "cap_eok": 100297,
    "외국인": {
-    "net5": 435,
-    "net20": -276,
-    "pct5": 0.44,
-    "pct20": -0.28,
-    "streak": -1,
+    "net5": 348,
+    "net20": -212,
+    "pct5": 0.35,
+    "pct20": -0.21,
+    "streak": 1,
     "rising": false
    },
    "기관": {
-    "net5": -282,
-    "net20": 1707,
-    "pct5": -0.28,
-    "pct20": 1.72,
-    "streak": -1,
+    "net5": -510,
+    "net20": 1666,
+    "pct5": -0.51,
+    "pct20": 1.66,
+    "streak": -2,
     "rising": true
    },
    "group": "놓친종목"
@@ -1283,21 +1283,21 @@
   "218410": {
    "code": "218410",
    "name": "RFHIC",
-   "cap_eok": 17435,
+   "cap_eok": 17249,
    "외국인": {
-    "net5": 318,
-    "net20": -344,
-    "pct5": 1.82,
-    "pct20": -1.97,
-    "streak": 4,
+    "net5": 369,
+    "net20": -267,
+    "pct5": 2.14,
+    "pct20": -1.55,
+    "streak": 5,
     "rising": false
    },
    "기관": {
-    "net5": -43,
-    "net20": 1072,
-    "pct5": -0.24,
-    "pct20": 6.15,
-    "streak": -1,
+    "net5": -206,
+    "net20": 942,
+    "pct5": -1.2,
+    "pct20": 5.46,
+    "streak": -2,
     "rising": true
    },
    "group": "놓친종목"
@@ -1305,21 +1305,21 @@
   "222800": {
    "code": "222800",
    "name": "심텍",
-   "cap_eok": 44756,
+   "cap_eok": 42131,
    "외국인": {
-    "net5": 558,
-    "net20": -966,
-    "pct5": 1.25,
-    "pct20": -2.16,
-    "streak": -1,
+    "net5": 312,
+    "net20": -942,
+    "pct5": 0.74,
+    "pct20": -2.23,
+    "streak": -2,
     "rising": false
    },
    "기관": {
-    "net5": 243,
-    "net20": 584,
-    "pct5": 0.54,
-    "pct20": 1.31,
-    "streak": -1,
+    "net5": 95,
+    "net20": 196,
+    "pct5": 0.22,
+    "pct20": 0.46,
+    "streak": -2,
     "rising": false
    },
    "group": "놓친종목"
@@ -1327,21 +1327,21 @@
   "089970": {
    "code": "089970",
    "name": "브이엠",
-   "cap_eok": 10927,
+   "cap_eok": 9770,
    "외국인": {
-    "net5": -102,
-    "net20": -337,
-    "pct5": -0.94,
-    "pct20": -3.08,
-    "streak": -2,
+    "net5": -217,
+    "net20": -414,
+    "pct5": -2.22,
+    "pct20": -4.24,
+    "streak": -3,
     "rising": false
    },
    "기관": {
-    "net5": -479,
-    "net20": -277,
-    "pct5": -4.39,
-    "pct20": -2.53,
-    "streak": 1,
+    "net5": -496,
+    "net20": -326,
+    "pct5": -5.07,
+    "pct20": -3.34,
+    "streak": -1,
     "rising": false
    },
    "group": "놓친종목"
@@ -1349,21 +1349,21 @@
   "062040": {
    "code": "062040",
    "name": "산일전기",
-   "cap_eok": 41061,
+   "cap_eok": 40878,
    "외국인": {
-    "net5": -490,
-    "net20": -284,
-    "pct5": -1.19,
-    "pct20": -0.69,
-    "streak": 1,
+    "net5": -571,
+    "net20": -387,
+    "pct5": -1.4,
+    "pct20": -0.95,
+    "streak": -1,
     "rising": false
    },
    "기관": {
-    "net5": 602,
-    "net20": 340,
-    "pct5": 1.47,
-    "pct20": 0.83,
-    "streak": -1,
+    "net5": 576,
+    "net20": 385,
+    "pct5": 1.41,
+    "pct20": 0.94,
+    "streak": 1,
     "rising": true
    },
    "group": "놓친종목"
@@ -1371,21 +1371,21 @@
   "119850": {
    "code": "119850",
    "name": "지엔씨에너지",
-   "cap_eok": 5140,
+   "cap_eok": 4984,
    "외국인": {
-    "net5": -5,
-    "net20": -89,
-    "pct5": -0.1,
-    "pct20": -1.73,
-    "streak": 2,
+    "net5": 2,
+    "net20": -25,
+    "pct5": 0.05,
+    "pct20": -0.51,
+    "streak": 3,
     "rising": false
    },
    "기관": {
-    "net5": 40,
-    "net20": 66,
-    "pct5": 0.77,
-    "pct20": 1.28,
-    "streak": -1,
+    "net5": 34,
+    "net20": 32,
+    "pct5": 0.68,
+    "pct20": 0.64,
+    "streak": -2,
     "rising": true
    },
    "group": "라운지"
@@ -1393,21 +1393,21 @@
   "036930": {
    "code": "036930",
    "name": "주성엔지니어링",
-   "cap_eok": 71860,
+   "cap_eok": 67630,
    "외국인": {
-    "net5": 217,
-    "net20": -755,
-    "pct5": 0.3,
-    "pct20": -1.05,
-    "streak": 3,
+    "net5": 99,
+    "net20": -1096,
+    "pct5": 0.15,
+    "pct20": -1.62,
+    "streak": -1,
     "rising": false
    },
    "기관": {
-    "net5": 17,
-    "net20": 560,
-    "pct5": 0.02,
-    "pct20": 0.78,
-    "streak": -1,
+    "net5": -305,
+    "net20": 263,
+    "pct5": -0.45,
+    "pct20": 0.39,
+    "streak": -2,
     "rising": true
    },
    "group": "라운지"
@@ -1417,19 +1417,19 @@
    "name": "DB하이텍",
    "cap_eok": 32628,
    "외국인": {
-    "net5": 235,
-    "net20": 118,
-    "pct5": 0.72,
-    "pct20": 0.36,
-    "streak": 11,
+    "net5": 214,
+    "net20": 99,
+    "pct5": 0.66,
+    "pct20": 0.3,
+    "streak": -1,
     "rising": true
    },
    "기관": {
-    "net5": -70,
-    "net20": -483,
-    "pct5": -0.21,
-    "pct20": -1.48,
-    "streak": -1,
+    "net5": -91,
+    "net20": -473,
+    "pct5": -0.28,
+    "pct20": -1.45,
+    "streak": -2,
     "rising": false
    },
    "group": "라운지"
@@ -1437,21 +1437,21 @@
   "353200": {
    "code": "353200",
    "name": "대덕전자",
-   "cap_eok": 41214,
+   "cap_eok": 40423,
    "외국인": {
-    "net5": 131,
-    "net20": -209,
-    "pct5": 0.32,
-    "pct20": -0.51,
-    "streak": 2,
+    "net5": -5,
+    "net20": -262,
+    "pct5": -0.01,
+    "pct20": -0.65,
+    "streak": -1,
     "rising": false
    },
    "기관": {
-    "net5": 460,
-    "net20": 764,
-    "pct5": 1.12,
-    "pct20": 1.85,
-    "streak": 5,
+    "net5": 434,
+    "net20": 586,
+    "pct5": 1.07,
+    "pct20": 1.45,
+    "streak": 6,
     "rising": true
    },
    "group": "라운지"
@@ -1459,21 +1459,21 @@
   "067310": {
    "code": "067310",
    "name": "하나마이크론",
-   "cap_eok": 15758,
+   "cap_eok": 15393,
    "외국인": {
-    "net5": 0,
-    "net20": -479,
-    "pct5": 0.0,
-    "pct20": -3.04,
-    "streak": 1,
+    "net5": -3,
+    "net20": -485,
+    "pct5": -0.02,
+    "pct20": -3.15,
+    "streak": -1,
     "rising": false
    },
    "기관": {
-    "net5": -23,
-    "net20": -7,
-    "pct5": -0.15,
-    "pct20": -0.05,
-    "streak": -1,
+    "net5": -70,
+    "net20": -31,
+    "pct5": -0.46,
+    "pct20": -0.2,
+    "streak": -2,
     "rising": false
    },
    "group": "라운지"
@@ -1481,21 +1481,21 @@
   "042700": {
    "code": "042700",
    "name": "한미반도체",
-   "cap_eok": 161173,
+   "cap_eok": 159648,
    "외국인": {
-    "net5": 81,
-    "net20": 905,
-    "pct5": 0.05,
-    "pct20": 0.56,
-    "streak": 1,
+    "net5": 159,
+    "net20": 916,
+    "pct5": 0.1,
+    "pct20": 0.57,
+    "streak": 2,
     "rising": true
    },
    "기관": {
-    "net5": 187,
-    "net20": -215,
-    "pct5": 0.12,
-    "pct20": -0.13,
-    "streak": -1,
+    "net5": 178,
+    "net20": -353,
+    "pct5": 0.11,
+    "pct20": -0.22,
+    "streak": -2,
     "rising": false
    },
    "group": "라운지"
@@ -1503,21 +1503,21 @@
   "005290": {
    "code": "005290",
    "name": "동진쎄미켐",
-   "cap_eok": 17992,
+   "cap_eok": 18043,
    "외국인": {
-    "net5": -11,
-    "net20": -61,
-    "pct5": -0.06,
-    "pct20": -0.34,
-    "streak": 2,
+    "net5": 5,
+    "net20": -77,
+    "pct5": 0.03,
+    "pct20": -0.43,
+    "streak": 3,
     "rising": false
    },
    "기관": {
-    "net5": 27,
-    "net20": 147,
-    "pct5": 0.15,
-    "pct20": 0.82,
-    "streak": -1,
+    "net5": 2,
+    "net20": 142,
+    "pct5": 0.01,
+    "pct20": 0.79,
+    "streak": 1,
     "rising": true
    },
    "group": "라운지"
@@ -1525,21 +1525,21 @@
   "298040": {
    "code": "298040",
    "name": "효성중공업",
-   "cap_eok": 202063,
+   "cap_eok": 204954,
    "외국인": {
-    "net5": 908,
-    "net20": 1808,
-    "pct5": 0.45,
-    "pct20": 0.89,
-    "streak": 7,
+    "net5": 455,
+    "net20": 1422,
+    "pct5": 0.22,
+    "pct20": 0.69,
+    "streak": -1,
     "rising": true
    },
    "기관": {
-    "net5": 618,
-    "net20": 854,
+    "net5": 628,
+    "net20": 1106,
     "pct5": 0.31,
-    "pct20": 0.42,
-    "streak": -1,
+    "pct20": 0.54,
+    "streak": 1,
     "rising": true
    },
    "group": "라운지"
@@ -1547,21 +1547,21 @@
   "010060": {
    "code": "010060",
    "name": "OCI홀딩스",
-   "cap_eok": 36318,
+   "cap_eok": 33492,
    "외국인": {
-    "net5": 232,
-    "net20": 640,
-    "pct5": 0.64,
-    "pct20": 1.76,
-    "streak": 6,
+    "net5": 181,
+    "net20": 634,
+    "pct5": 0.54,
+    "pct20": 1.89,
+    "streak": -1,
     "rising": true
    },
    "기관": {
-    "net5": 131,
-    "net20": -121,
-    "pct5": 0.36,
-    "pct20": -0.33,
-    "streak": -1,
+    "net5": 9,
+    "net20": -297,
+    "pct5": 0.03,
+    "pct20": -0.89,
+    "streak": -2,
     "rising": false
    },
    "group": "라운지"
@@ -1569,21 +1569,21 @@
   "196170": {
    "code": "196170",
    "name": "알테오젠",
-   "cap_eok": 127496,
+   "cap_eok": 125824,
    "외국인": {
-    "net5": 179,
-    "net20": 1431,
-    "pct5": 0.14,
-    "pct20": 1.12,
-    "streak": 4,
+    "net5": 308,
+    "net20": 1285,
+    "pct5": 0.24,
+    "pct20": 1.02,
+    "streak": 5,
     "rising": true
    },
    "기관": {
-    "net5": -290,
-    "net20": -604,
-    "pct5": -0.23,
-    "pct20": -0.47,
-    "streak": -1,
+    "net5": -457,
+    "net20": -380,
+    "pct5": -0.36,
+    "pct20": -0.3,
+    "streak": -2,
     "rising": false
    },
    "group": "라운지"
@@ -1591,21 +1591,21 @@
   "066970": {
    "code": "066970",
    "name": "엘앤에프",
-   "cap_eok": 28237,
+   "cap_eok": 28359,
    "외국인": {
-    "net5": -201,
-    "net20": -89,
-    "pct5": -0.71,
-    "pct20": -0.32,
-    "streak": 2,
+    "net5": -195,
+    "net20": -82,
+    "pct5": -0.69,
+    "pct20": -0.29,
+    "streak": 3,
     "rising": false
    },
    "기관": {
-    "net5": -272,
-    "net20": -260,
-    "pct5": -0.96,
-    "pct20": -0.92,
-    "streak": 1,
+    "net5": -190,
+    "net20": -243,
+    "pct5": -0.67,
+    "pct20": -0.86,
+    "streak": 2,
     "rising": false
    },
    "group": "라운지"
@@ -1613,21 +1613,21 @@
   "035420": {
    "code": "035420",
    "name": "NAVER",
-   "cap_eok": 257387,
+   "cap_eok": 255959,
    "외국인": {
-    "net5": 224,
-    "net20": 600,
-    "pct5": 0.09,
-    "pct20": 0.23,
-    "streak": 4,
+    "net5": 388,
+    "net20": 719,
+    "pct5": 0.15,
+    "pct20": 0.28,
+    "streak": 5,
     "rising": true
    },
    "기관": {
-    "net5": -392,
-    "net20": -1258,
-    "pct5": -0.15,
-    "pct20": -0.49,
-    "streak": -1,
+    "net5": -242,
+    "net20": -1688,
+    "pct5": -0.09,
+    "pct20": -0.66,
+    "streak": -2,
     "rising": false
    },
    "group": "라운지"
@@ -1635,21 +1635,21 @@
   "060720": {
    "code": "060720",
    "name": "KH바텍",
-   "cap_eok": 3874,
+   "cap_eok": 3590,
    "외국인": {
-    "net5": 123,
-    "net20": 143,
-    "pct5": 3.17,
-    "pct20": 3.68,
-    "streak": 4,
+    "net5": 118,
+    "net20": 134,
+    "pct5": 3.3,
+    "pct20": 3.73,
+    "streak": -1,
     "rising": true
    },
    "기관": {
-    "net5": -31,
-    "net20": -21,
-    "pct5": -0.79,
-    "pct20": -0.54,
-    "streak": -1,
+    "net5": -15,
+    "net20": -19,
+    "pct5": -0.43,
+    "pct20": -0.53,
+    "streak": 1,
     "rising": false
    },
    "group": "라운지"

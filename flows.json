@@ -1,653 +1,653 @@
 {
- "updated": "2026-12-06 14:26 KST",
+ "updated": "2026-12-07 17:21 KST",
  "unit": "억원",
  "stocks": [
   {
    "code": "005930",
    "name": "삼성전자",
    "group": "핵심",
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "foreign": {
-    "today": -2636.2,
-    "sum5": 18506.8,
-    "sum20": 10812.9,
-    "streak": -1
+    "today": -1396.1,
+    "sum5": 7424.8,
+    "sum20": 10282.9,
+    "streak": -2
    },
    "inst": {
-    "today": 3748.1,
-    "sum5": 4143.9,
-    "sum20": 11573.8,
-    "streak": 3
+    "today": -390.8,
+    "sum5": 5779.8,
+    "sum20": 8282.0,
+    "streak": -1
    },
    "indiv": {
-    "today": -970.1,
-    "sum5": -21651.1,
-    "sum20": -21507.8,
-    "streak": -7
+    "today": 1563.2,
+    "sum5": -12561.3,
+    "sum20": -18356.6,
+    "streak": 1
    }
   },
   {
    "code": "009150",
    "name": "삼성전기",
    "group": "핵심",
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "foreign": {
-    "today": -1126.0,
-    "sum5": 5269.7,
-    "sum20": 2314.5,
-    "streak": -1
+    "today": -881.0,
+    "sum5": 2023.2,
+    "sum20": 1711.3,
+    "streak": -2
    },
    "inst": {
-    "today": -503.9,
-    "sum5": 2307.7,
-    "sum20": 1099.5,
-    "streak": -1
+    "today": -65.7,
+    "sum5": 1335.2,
+    "sum20": 1093.2,
+    "streak": -2
    },
    "indiv": {
-    "today": 1640.9,
-    "sum5": -7387.2,
-    "sum20": -3358.0,
-    "streak": 1
+    "today": 978.7,
+    "sum5": -3151.7,
+    "sum20": -2701.3,
+    "streak": 2
    }
   },
   {
    "code": "006400",
    "name": "삼성SDI",
    "group": "핵심",
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "foreign": {
-    "today": 374.9,
-    "sum5": 639.3,
-    "sum20": 423.1,
-    "streak": 3
+    "today": 129.8,
+    "sum5": 660.8,
+    "sum20": 1290.8,
+    "streak": 4
    },
    "inst": {
-    "today": -190.9,
-    "sum5": 65.6,
-    "sum20": 786.7,
-    "streak": -3
+    "today": -294.0,
+    "sum5": -301.3,
+    "sum20": 1175.8,
+    "streak": -4
    },
    "indiv": {
-    "today": -177.4,
-    "sum5": -702.4,
-    "sum20": -1171.6,
-    "streak": -1
+    "today": 167.2,
+    "sum5": -342.6,
+    "sum20": -2432.6,
+    "streak": 1
    }
   },
   {
    "code": "010120",
    "name": "LS ELECTRIC",
    "group": "핵심",
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "foreign": {
-    "today": -11.9,
-    "sum5": -176.9,
-    "sum20": 211.9,
-    "streak": -4
+    "today": -263.8,
+    "sum5": -532.2,
+    "sum20": -34.5,
+    "streak": -5
    },
    "inst": {
-    "today": 45.0,
-    "sum5": 1012.2,
-    "sum20": 1020.6,
-    "streak": 5
+    "today": 86.8,
+    "sum5": 1076.6,
+    "sum20": 1095.4,
+    "streak": 6
    },
    "indiv": {
-    "today": -32.5,
-    "sum5": -817.0,
-    "sum20": -1194.5,
-    "streak": -6
+    "today": 176.2,
+    "sum5": -528.2,
+    "sum20": -1029.4,
+    "streak": 1
    }
   },
   {
    "code": "012330",
    "name": "현대모비스",
    "group": "핵심",
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "foreign": {
-    "today": -127.2,
-    "sum5": -204.3,
-    "sum20": -1160.9,
-    "streak": -1
+    "today": 33.0,
+    "sum5": -128.0,
+    "sum20": -996.5,
+    "streak": 1
    },
    "inst": {
-    "today": 104.4,
-    "sum5": -96.9,
-    "sum20": 925.2,
-    "streak": 1
+    "today": -61.7,
+    "sum5": -243.6,
+    "sum20": 729.4,
+    "streak": -1
    },
    "indiv": {
-    "today": 26.2,
-    "sum5": 288.6,
-    "sum20": 219.6,
-    "streak": 1
+    "today": 27.0,
+    "sum5": 357.8,
+    "sum20": 252.9,
+    "streak": 2
    }
   },
   {
    "code": "000660",
    "name": "SK하이닉스",
    "group": "놓친종목",
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "foreign": {
-    "today": -7874.6,
-    "sum5": 11080.4,
-    "sum20": -9992.0,
-    "streak": -2
+    "today": -3477.1,
+    "sum5": -6899.0,
+    "sum20": -13488.8,
+    "streak": -3
    },
    "inst": {
-    "today": 740.2,
-    "sum5": -21847.3,
-    "sum20": -32856.3,
-    "streak": 1
+    "today": -4710.3,
+    "sum5": -17648.6,
+    "sum20": -37312.6,
+    "streak": -1
    },
    "indiv": {
-    "today": -2152.5,
-    "sum5": -33326.6,
-    "sum20": -61411.6,
-    "streak": -7
+    "today": -226.2,
+    "sum5": -19862.0,
+    "sum20": -57772.1,
+    "streak": -8
    }
   },
   {
    "code": "437730",
    "name": "삼현",
    "group": "놓친종목",
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "foreign": {
-    "today": 86.0,
-    "sum5": 48.4,
-    "sum20": 94.0,
-    "streak": 2
+    "today": -6.3,
+    "sum5": 24.1,
+    "sum20": 86.4,
+    "streak": -1
    },
    "inst": {
-    "today": -147.6,
-    "sum5": -147.3,
-    "sum20": 400.4,
-    "streak": -4
+    "today": 33.2,
+    "sum5": -144.5,
+    "sum20": 434.5,
+    "streak": 1
    },
    "indiv": {
-    "today": 45.7,
-    "sum5": 103.9,
-    "sum20": -501.8,
-    "streak": 1
+    "today": -26.5,
+    "sum5": 112.8,
+    "sum20": -527.4,
+    "streak": -1
    }
   },
   {
    "code": "108490",
    "name": "로보티즈",
    "group": "놓친종목",
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "foreign": {
-    "today": 147.3,
-    "sum5": 603.1,
-    "sum20": 497.3,
-    "streak": 4
+    "today": 2.8,
+    "sum5": 660.5,
+    "sum20": 555.8,
+    "streak": 5
    },
    "inst": {
-    "today": -517.2,
-    "sum5": -1033.3,
-    "sum20": 449.8,
-    "streak": -5
+    "today": -43.8,
+    "sum5": -950.4,
+    "sum20": 436.1,
+    "streak": -6
    },
    "indiv": {
-    "today": 368.3,
-    "sum5": 434.5,
-    "sum20": -962.2,
-    "streak": 2
+    "today": 39.9,
+    "sum5": 306.9,
+    "sum20": -1007.4,
+    "streak": 3
    }
   },
   {
    "code": "058610",
    "name": "에스피지",
    "group": "놓친종목",
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "foreign": {
-    "today": 60.7,
-    "sum5": 242.5,
-    "sum20": -60.5,
-    "streak": 5
+    "today": -45.4,
+    "sum5": 134.7,
+    "sum20": -114.7,
+    "streak": -1
    },
    "inst": {
-    "today": -87.1,
-    "sum5": -146.0,
-    "sum20": 356.9,
-    "streak": -4
+    "today": 6.9,
+    "sum5": -163.7,
+    "sum20": 355.4,
+    "streak": 1
    },
    "indiv": {
-    "today": 27.1,
-    "sum5": -94.2,
-    "sum20": -296.8,
-    "streak": 1
+    "today": 41.9,
+    "sum5": 33.3,
+    "sum20": -237.9,
+    "streak": 2
    }
   },
   {
    "code": "277810",
    "name": "레인보우로보틱스",
    "group": "놓친종목",
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "foreign": {
-    "today": -373.7,
-    "sum5": 447.3,
-    "sum20": -265.2,
-    "streak": -1
+    "today": 60.3,
+    "sum5": 360.2,
+    "sum20": -201.0,
+    "streak": 1
    },
    "inst": {
-    "today": -404.7,
-    "sum5": -281.8,
-    "sum20": 1707.0,
-    "streak": -1
+    "today": -34.6,
+    "sum5": -509.8,
+    "sum20": 1665.7,
+    "streak": -2
    },
    "indiv": {
-    "today": 768.2,
-    "sum5": -128.7,
-    "sum20": -1427.2,
-    "streak": 1
+    "today": -25.0,
+    "sum5": 162.5,
+    "sum20": -1451.7,
+    "streak": -1
    }
   },
   {
    "code": "218410",
    "name": "RFHIC",
    "group": "놓친종목",
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "foreign": {
-    "today": 205.5,
-    "sum5": 316.3,
-    "sum20": -347.5,
-    "streak": 4
+    "today": 13.4,
+    "sum5": 368.9,
+    "sum20": -270.3,
+    "streak": 5
    },
    "inst": {
-    "today": -194.8,
-    "sum5": -42.5,
-    "sum20": 1071.8,
-    "streak": -1
+    "today": -1.3,
+    "sum5": -206.3,
+    "sum20": 941.9,
+    "streak": -2
    },
    "indiv": {
-    "today": -3.5,
-    "sum5": -278.5,
-    "sum20": -733.4,
-    "streak": -8
+    "today": -13.6,
+    "sum5": -158.7,
+    "sum20": -682.4,
+    "streak": -9
    }
   },
   {
    "code": "222800",
    "name": "심텍",
    "group": "놓친종목",
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "foreign": {
-    "today": -6.7,
-    "sum5": 574.5,
-    "sum20": -975.9,
-    "streak": -1
+    "today": -138.6,
+    "sum5": 332.7,
+    "sum20": -949.9,
+    "streak": -2
    },
    "inst": {
-    "today": -115.0,
-    "sum5": 243.1,
-    "sum20": 584.2,
-    "streak": -1
+    "today": -107.7,
+    "sum5": 94.8,
+    "sum20": 195.5,
+    "streak": -2
    },
    "indiv": {
-    "today": 119.5,
-    "sum5": -806.1,
-    "sum20": 373.3,
-    "streak": 1
+    "today": 241.4,
+    "sum5": -426.1,
+    "sum20": 731.2,
+    "streak": 2
    }
   },
   {
    "code": "089970",
    "name": "브이엠",
    "group": "놓친종목",
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "foreign": {
-    "today": -97.2,
-    "sum5": -102.5,
-    "sum20": -337.4,
-    "streak": -2
+    "today": -103.6,
+    "sum5": -216.4,
+    "sum20": -414.9,
+    "streak": -3
    },
    "inst": {
-    "today": 126.2,
-    "sum5": -479.3,
-    "sum20": -276.8,
-    "streak": 1
+    "today": -9.1,
+    "sum5": -495.6,
+    "sum20": -326.5,
+    "streak": -1
    },
    "indiv": {
-    "today": -30.7,
-    "sum5": -25.9,
-    "sum20": -2.2,
-    "streak": -1
+    "today": 109.1,
+    "sum5": 101.3,
+    "sum20": 121.6,
+    "streak": 1
    }
   },
   {
    "code": "062040",
    "name": "산일전기",
    "group": "놓친종목",
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "foreign": {
-    "today": 94.6,
-    "sum5": -489.6,
-    "sum20": -284.7,
-    "streak": 1
-   },
-   "inst": {
-    "today": -66.4,
-    "sum5": 602.2,
-    "sum20": 339.6,
+    "today": -94.2,
+    "sum5": -569.9,
+    "sum20": -387.5,
     "streak": -1
    },
+   "inst": {
+    "today": 31.6,
+    "sum5": 576.4,
+    "sum20": 384.8,
+    "streak": 1
+   },
    "indiv": {
-    "today": -23.5,
-    "sum5": -117.5,
-    "sum20": -48.2,
-    "streak": -2
+    "today": 61.9,
+    "sum5": -11.6,
+    "sum20": 10.3,
+    "streak": 1
    }
   },
   {
    "code": "119850",
    "name": "지엔씨에너지",
    "group": "라운지",
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "foreign": {
-    "today": 7.4,
-    "sum5": -5.5,
-    "sum20": -90.7,
-    "streak": 2
+    "today": 11.9,
+    "sum5": 2.3,
+    "sum20": -26.7,
+    "streak": 3
    },
    "inst": {
-    "today": -0.4,
-    "sum5": 39.7,
-    "sum20": 66.0,
-    "streak": -1
+    "today": -1.8,
+    "sum5": 33.7,
+    "sum20": 31.9,
+    "streak": -2
    },
    "indiv": {
-    "today": -4.9,
-    "sum5": -31.7,
-    "sum20": 16.8,
-    "streak": -2
+    "today": -8.8,
+    "sum5": -32.3,
+    "sum20": -9.6,
+    "streak": -3
    }
   },
   {
    "code": "036930",
    "name": "주성엔지니어링",
    "group": "라운지",
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "foreign": {
-    "today": 129.3,
-    "sum5": 216.9,
-    "sum20": -758.4,
-    "streak": 3
-   },
-   "inst": {
-    "today": -191.0,
-    "sum5": 16.8,
-    "sum20": 559.8,
+    "today": -298.6,
+    "sum5": 101.1,
+    "sum20": -1096.2,
     "streak": -1
    },
+   "inst": {
+    "today": -187.6,
+    "sum5": -305.1,
+    "sum20": 263.2,
+    "streak": -2
+   },
    "indiv": {
-    "today": 74.0,
-    "sum5": -192.9,
-    "sum20": 221.9,
-    "streak": 1
+    "today": 486.0,
+    "sum5": 247.1,
+    "sum20": 870.9,
+    "streak": 2
    }
   },
   {
    "code": "000990",
    "name": "DB하이텍",
    "group": "라운지",
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "foreign": {
-    "today": 80.4,
-    "sum5": 235.7,
-    "sum20": 120.0,
-    "streak": 11
-   },
-   "inst": {
-    "today": -66.0,
-    "sum5": -69.6,
-    "sum20": -482.8,
+    "today": -3.3,
+    "sum5": 215.3,
+    "sum20": 101.4,
     "streak": -1
    },
+   "inst": {
+    "today": -0.2,
+    "sum5": -91.2,
+    "sum20": -473.5,
+    "streak": -2
+   },
    "indiv": {
-    "today": -15.0,
-    "sum5": -163.9,
-    "sum20": 369.9,
-    "streak": -7
+    "today": 2.0,
+    "sum5": -125.9,
+    "sum20": 376.1,
+    "streak": 1
    }
   },
   {
    "code": "353200",
    "name": "대덕전자",
    "group": "라운지",
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "foreign": {
-    "today": 55.6,
-    "sum5": 130.2,
-    "sum20": -238.4,
-    "streak": 2
+    "today": -73.8,
+    "sum5": -7.3,
+    "sum20": -291.4,
+    "streak": -1
    },
    "inst": {
-    "today": 11.2,
-    "sum5": 460.0,
-    "sum20": 764.1,
-    "streak": 5
+    "today": 16.6,
+    "sum5": 434.2,
+    "sum20": 586.4,
+    "streak": 6
    },
    "indiv": {
-    "today": -51.8,
-    "sum5": -591.5,
-    "sum20": -531.3,
-    "streak": -5
+    "today": 50.8,
+    "sum5": -428.8,
+    "sum20": -306.7,
+    "streak": 1
    }
   },
   {
    "code": "067310",
    "name": "하나마이크론",
    "group": "라운지",
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "foreign": {
-    "today": 13.3,
-    "sum5": -1.0,
-    "sum20": -477.2,
-    "streak": 1
-   },
-   "inst": {
-    "today": -34.7,
-    "sum5": -23.3,
-    "sum20": -7.2,
+    "today": -7.3,
+    "sum5": -3.8,
+    "sum20": -482.8,
     "streak": -1
    },
+   "inst": {
+    "today": -18.2,
+    "sum5": -70.3,
+    "sum20": -30.9,
+    "streak": -2
+   },
    "indiv": {
-    "today": 29.0,
-    "sum5": 23.0,
-    "sum20": 491.9,
-    "streak": 4
+    "today": 22.1,
+    "sum5": 78.0,
+    "sum20": 518.7,
+    "streak": 5
    }
   },
   {
    "code": "042700",
    "name": "한미반도체",
    "group": "라운지",
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "foreign": {
-    "today": 49.6,
-    "sum5": 78.0,
-    "sum20": 901.9,
-    "streak": 1
+    "today": 13.1,
+    "sum5": 153.2,
+    "sum20": 912.8,
+    "streak": 2
    },
    "inst": {
-    "today": -81.2,
-    "sum5": 186.7,
-    "sum20": -214.7,
-    "streak": -1
+    "today": -34.3,
+    "sum5": 177.5,
+    "sum20": -353.4,
+    "streak": -2
    },
    "indiv": {
-    "today": 28.4,
-    "sum5": -265.2,
-    "sum20": -692.9,
-    "streak": 1
+    "today": 21.4,
+    "sum5": -331.7,
+    "sum20": -560.0,
+    "streak": 2
    }
   },
   {
    "code": "005290",
    "name": "동진쎄미켐",
    "group": "라운지",
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "foreign": {
-    "today": 1.4,
-    "sum5": -10.6,
-    "sum20": -61.5,
-    "streak": 2
+    "today": 3.4,
+    "sum5": 5.9,
+    "sum20": -77.8,
+    "streak": 3
    },
    "inst": {
-    "today": -4.3,
-    "sum5": 27.4,
-    "sum20": 146.9,
-    "streak": -1
+    "today": 3.8,
+    "sum5": 1.5,
+    "sum20": 142.0,
+    "streak": 1
    },
    "indiv": {
-    "today": 0.9,
-    "sum5": -24.1,
-    "sum20": -93.6,
-    "streak": 1
+    "today": -7.3,
+    "sum5": -15.1,
+    "sum20": -72.8,
+    "streak": -1
    }
   },
   {
    "code": "298040",
    "name": "효성중공업",
    "group": "라운지",
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "foreign": {
-    "today": 110.0,
-    "sum5": 887.9,
-    "sum20": 1774.4,
-    "streak": 7
-   },
-   "inst": {
-    "today": -193.6,
-    "sum5": 617.8,
-    "sum20": 854.0,
+    "today": -177.6,
+    "sum5": 445.7,
+    "sum20": 1389.6,
     "streak": -1
    },
-   "indiv": {
-    "today": 89.6,
-    "sum5": -1472.2,
-    "sum20": -2586.2,
+   "inst": {
+    "today": 117.7,
+    "sum5": 628.2,
+    "sum20": 1106.3,
     "streak": 1
+   },
+   "indiv": {
+    "today": 59.8,
+    "sum5": -1042.6,
+    "sum20": -2454.9,
+    "streak": 2
    }
   },
   {
    "code": "010060",
    "name": "OCI홀딩스",
    "group": "라운지",
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "foreign": {
-    "today": 116.8,
-    "sum5": 230.5,
-    "sum20": 638.4,
-    "streak": 6
-   },
-   "inst": {
-    "today": -60.2,
-    "sum5": 130.8,
-    "sum20": -120.8,
+    "today": -17.9,
+    "sum5": 180.2,
+    "sum20": 632.9,
     "streak": -1
    },
+   "inst": {
+    "today": -119.2,
+    "sum5": 8.5,
+    "sum20": -297.5,
+    "streak": -2
+   },
    "indiv": {
-    "today": -53.4,
-    "sum5": -381.3,
-    "sum20": -526.2,
-    "streak": -7
+    "today": 138.4,
+    "sum5": -202.7,
+    "sum20": -336.8,
+    "streak": 1
    }
   },
   {
    "code": "196170",
    "name": "알테오젠",
    "group": "라운지",
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "foreign": {
-    "today": 73.7,
-    "sum5": 180.1,
-    "sum20": 1435.2,
-    "streak": 4
+    "today": 72.3,
+    "sum5": 308.6,
+    "sum20": 1287.9,
+    "streak": 5
    },
    "inst": {
-    "today": -191.2,
-    "sum5": -289.7,
-    "sum20": -604.2,
-    "streak": -1
+    "today": -73.2,
+    "sum5": -456.9,
+    "sum20": -379.8,
+    "streak": -2
    },
    "indiv": {
-    "today": 118.9,
-    "sum5": 115.6,
-    "sum20": -843.1,
-    "streak": 1
+    "today": 23.4,
+    "sum5": 185.6,
+    "sum20": -908.8,
+    "streak": 2
    }
   },
   {
    "code": "066970",
    "name": "엘앤에프",
    "group": "라운지",
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "foreign": {
-    "today": 8.6,
-    "sum5": -200.0,
-    "sum20": -88.0,
-    "streak": 2
+    "today": 1.3,
+    "sum5": -193.7,
+    "sum20": -80.4,
+    "streak": 3
    },
    "inst": {
-    "today": 51.0,
-    "sum5": -271.6,
-    "sum20": -259.7,
-    "streak": 1
+    "today": 4.5,
+    "sum5": -190.4,
+    "sum20": -242.9,
+    "streak": 2
    },
    "indiv": {
-    "today": -57.5,
-    "sum5": 466.8,
-    "sum20": 341.0,
-    "streak": -2
+    "today": -5.1,
+    "sum5": 381.1,
+    "sum20": 316.1,
+    "streak": -3
    }
   },
   {
    "code": "035420",
    "name": "NAVER",
    "group": "라운지",
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "foreign": {
-    "today": 37.3,
-    "sum5": 221.3,
-    "sum20": 606.4,
-    "streak": 3
+    "today": 146.2,
+    "sum5": 385.3,
+    "sum20": 727.5,
+    "streak": 4
    },
    "inst": {
-    "today": -110.4,
-    "sum5": -391.8,
-    "sum20": -1258.2,
-    "streak": -1
+    "today": -110.0,
+    "sum5": -242.3,
+    "sum20": -1687.8,
+    "streak": -2
    },
    "indiv": {
-    "today": 67.2,
-    "sum5": 168.5,
-    "sum20": 718.4,
-    "streak": 1
+    "today": -38.9,
+    "sum5": -149.8,
+    "sum20": 1016.3,
+    "streak": -1
    }
   },
   {
    "code": "060720",
    "name": "KH바텍",
    "group": "라운지",
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "foreign": {
-    "today": 36.3,
-    "sum5": 121.1,
-    "sum20": 140.9,
-    "streak": 4
-   },
-   "inst": {
-    "today": -14.5,
-    "sum5": -30.6,
-    "sum20": -20.7,
+    "today": -8.6,
+    "sum5": 117.8,
+    "sum20": 132.0,
     "streak": -1
    },
+   "inst": {
+    "today": 2.1,
+    "sum5": -15.5,
+    "sum20": -18.9,
+    "streak": 1
+   },
    "indiv": {
-    "today": -20.4,
-    "sum5": -92.9,
-    "sum20": -121.1,
-    "streak": -4
+    "today": 6.5,
+    "sum5": -99.6,
+    "sum20": -114.0,
+    "streak": 1
    }
   }
  ]
