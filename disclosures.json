@@ -1,6 +1,186 @@
 {
- "updated": "2026-12-07 17:22 KST",
+ "updated": "2026-12-07 18:57 KST",
  "days": 3,
- "items": [],
- "error": "<urlopen error timed out>"
+ "items": [
+  {
+   "code": "196170",
+   "name": "알테오젠",
+   "group": "라운지",
+   "date": "2026-12-07",
+   "title": "[기재정정]주요사항보고서(회사합병결정)",
+   "filer": "알테오젠",
+   "remark": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000423"
+  },
+  {
+   "code": "196170",
+   "name": "알테오젠",
+   "group": "라운지",
+   "date": "2026-12-07",
+   "title": "[기재정정]증권신고서(합병)",
+   "filer": "알테오젠",
+   "remark": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000414"
+  },
+  {
+   "code": "089970",
+   "name": "브이엠",
+   "group": "놓친종목",
+   "date": "2026-12-07",
+   "title": "주식등의대량보유상황보고서(약식)",
+   "filer": "엔노피아",
+   "remark": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000286"
+  },
+  {
+   "code": "009150",
+   "name": "삼성전기",
+   "group": "핵심",
+   "date": "2026-12-07",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "filer": "김종한",
+   "remark": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000156"
+  },
+  {
+   "code": "009150",
+   "name": "삼성전기",
+   "group": "핵심",
+   "date": "2026-12-07",
+   "title": "최대주주등소유주식변동신고서",
+   "filer": "삼성전기",
+   "remark": "유",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800384"
+  },
+  {
+   "code": "005930",
+   "name": "삼성전자",
+   "group": "핵심",
+   "date": "2026-12-07",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "filer": "한정훈",
+   "remark": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000446"
+  },
+  {
+   "code": "005930",
+   "name": "삼성전자",
+   "group": "핵심",
+   "date": "2026-12-07",
+   "title": "조회공시요구(풍문또는보도)에대한답변(미확정)",
+   "filer": "삼성전자",
+   "remark": "유",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800533"
+  },
+  {
+   "code": "005930",
+   "name": "삼성전자",
+   "group": "핵심",
+   "date": "2026-12-07",
+   "title": "조회공시요구(풍문또는보도)",
+   "filer": "유가증권시장본부",
+   "remark": "유",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800248"
+  },
+  {
+   "code": "222800",
+   "name": "심텍",
+   "group": "놓친종목",
+   "date": "2026-12-04",
+   "title": "증권발행결과(자율공시)",
+   "filer": "심텍",
+   "remark": "코",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204900650"
+  },
+  {
+   "code": "222800",
+   "name": "심텍",
+   "group": "놓친종목",
+   "date": "2026-12-04",
+   "title": "증권발행결과(자율공시)",
+   "filer": "심텍",
+   "remark": "코",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204900647"
+  },
+  {
+   "code": "108490",
+   "name": "로보티즈",
+   "group": "놓친종목",
+   "date": "2026-12-04",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "filer": "김세형",
+   "remark": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000656"
+  },
+  {
+   "code": "089970",
+   "name": "브이엠",
+   "group": "놓친종목",
+   "date": "2026-12-04",
+   "title": "주식등의대량보유상황보고서(약식)",
+   "filer": "삼성자산운용",
+   "remark": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000365"
+  },
+  {
+   "code": "058610",
+   "name": "에스피지",
+   "group": "놓친종목",
+   "date": "2026-12-04",
+   "title": "주식등의대량보유상황보고서(약식)",
+   "filer": "삼성자산운용",
+   "remark": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000394"
+  },
+  {
+   "code": "010120",
+   "name": "LS ELECTRIC",
+   "group": "핵심",
+   "date": "2026-12-04",
+   "title": "타법인주식및출자증권취득결정",
+   "filer": "엘에스일렉트릭",
+   "remark": "유",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204800711"
+  },
+  {
+   "code": "010120",
+   "name": "LS ELECTRIC",
+   "group": "핵심",
+   "date": "2026-12-04",
+   "title": "[기재정정]단일판매ㆍ공급계약체결",
+   "filer": "엘에스일렉트릭",
+   "remark": "유",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204800643"
+  },
+  {
+   "code": "005930",
+   "name": "삼성전자",
+   "group": "핵심",
+   "date": "2026-12-04",
+   "title": "주식등의대량보유상황보고서(일반)",
+   "filer": "삼성물산",
+   "remark": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000637"
+  },
+  {
+   "code": "005930",
+   "name": "삼성전자",
+   "group": "핵심",
+   "date": "2026-12-04",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "filer": "김태영",
+   "remark": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000176"
+  },
+  {
+   "code": "000990",
+   "name": "DB하이텍",
+   "group": "라운지",
+   "date": "2026-12-04",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "filer": "정주환",
+   "remark": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000202"
+  }
+ ]
 }
