@@ -1,23 +1,23 @@
 {
- "updated": "2026-12-08 12:32 KST",
+ "updated": "2026-12-08 13:59 KST",
  "alerts": [
   {
-   "code": "108490",
-   "name": "로보티즈",
-   "group": "놓친종목",
+   "code": "006400",
+   "name": "삼성SDI",
+   "group": "핵심",
    "date": "2026-12-08",
    "kind": "224선 근처",
-   "detail": "224일선 대비 +1.9%",
+   "detail": "224일선 대비 -2.5%",
    "mine": false,
    "memo": ""
   },
   {
-   "code": "218410",
-   "name": "RFHIC",
+   "code": "058610",
+   "name": "에스피지",
    "group": "놓친종목",
    "date": "2026-12-08",
    "kind": "224선 근처",
-   "detail": "224일선 대비 +2.9%",
+   "detail": "224일선 대비 -2.9%",
    "mine": false,
    "memo": ""
   }
