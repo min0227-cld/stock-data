@@ -1,7 +1,167 @@
 {
- "updated": "2026-12-08 18:49 KST",
+ "updated": "2026-12-09 17:46 KST",
  "days": 3,
  "items": [
+  {
+   "code": "353200",
+   "name": "대덕전자",
+   "group": "라운지",
+   "date": "2026-12-09",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "filer": "국민연금공단",
+   "remark": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000009"
+  },
+  {
+   "code": "222800",
+   "name": "심텍",
+   "group": "놓친종목",
+   "date": "2026-12-09",
+   "title": "현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정",
+   "filer": "심텍",
+   "remark": "코",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209900485"
+  },
+  {
+   "code": "222800",
+   "name": "심텍",
+   "group": "놓친종목",
+   "date": "2026-12-09",
+   "title": "주주명부폐쇄기간또는기준일설정",
+   "filer": "심텍",
+   "remark": "코",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209900482"
+  },
+  {
+   "code": "222800",
+   "name": "심텍",
+   "group": "놓친종목",
+   "date": "2026-12-09",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "filer": "심텍홀딩스",
+   "remark": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000349"
+  },
+  {
+   "code": "222800",
+   "name": "심텍",
+   "group": "놓친종목",
+   "date": "2026-12-09",
+   "title": "주식등의대량보유상황보고서(일반)",
+   "filer": "심텍홀딩스",
+   "remark": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000333"
+  },
+  {
+   "code": "036930",
+   "name": "주성엔지니어링",
+   "group": "라운지",
+   "date": "2026-12-09",
+   "title": "주주명부폐쇄기간또는기준일설정",
+   "filer": "주성엔지니어링",
+   "remark": "코",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209900708"
+  },
+  {
+   "code": "035420",
+   "name": "NAVER",
+   "group": "라운지",
+   "date": "2026-12-09",
+   "title": "공정거래자율준수프로그램운영현황(안내공시)",
+   "filer": "NAVER",
+   "remark": "유",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800458"
+  },
+  {
+   "code": "012330",
+   "name": "현대모비스",
+   "group": "핵심",
+   "date": "2026-12-09",
+   "title": "기업설명회(IR)개최(안내공시)",
+   "filer": "현대모비스",
+   "remark": "유",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800422"
+  },
+  {
+   "code": "010060",
+   "name": "OCI홀딩스",
+   "group": "라운지",
+   "date": "2026-12-09",
+   "title": "주식소각결정(자회사의 주요경영사항)",
+   "filer": "OCI홀딩스",
+   "remark": "유",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800748"
+  },
+  {
+   "code": "010060",
+   "name": "OCI홀딩스",
+   "group": "라운지",
+   "date": "2026-12-09",
+   "title": "현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정(자회사의 주요경영사항)",
+   "filer": "OCI홀딩스",
+   "remark": "유",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800746"
+  },
+  {
+   "code": "005930",
+   "name": "삼성전자",
+   "group": "핵심",
+   "date": "2026-12-09",
+   "title": "최대주주등소유주식변동신고서",
+   "filer": "삼성전자",
+   "remark": "유",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800598"
+  },
+  {
+   "code": "005930",
+   "name": "삼성전자",
+   "group": "핵심",
+   "date": "2026-12-09",
+   "title": "타법인주식및출자증권취득결정",
+   "filer": "삼성전자",
+   "remark": "유",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800008"
+  },
+  {
+   "code": "005930",
+   "name": "삼성전자",
+   "group": "핵심",
+   "date": "2026-12-09",
+   "title": "유상증자결정(종속회사의주요경영사항)",
+   "filer": "삼성전자",
+   "remark": "유",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800011"
+  },
+  {
+   "code": "005930",
+   "name": "삼성전자",
+   "group": "핵심",
+   "date": "2026-12-09",
+   "title": "타법인주식및출자증권취득결정(종속회사의주요경영사항)",
+   "filer": "삼성전자",
+   "remark": "유",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800009"
+  },
+  {
+   "code": "000660",
+   "name": "SK하이닉스",
+   "group": "놓친종목",
+   "date": "2026-12-09",
+   "title": "[기재정정]임원ㆍ주요주주특정증권등소유상황보고서",
+   "filer": "이상락",
+   "remark": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000475"
+  },
+  {
+   "code": "000660",
+   "name": "SK하이닉스",
+   "group": "놓친종목",
+   "date": "2026-12-09",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "filer": "이상락",
+   "remark": "정",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000448"
+  },
   {
    "code": "196170",
    "name": "알테오젠",
