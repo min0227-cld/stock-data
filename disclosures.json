@@ -1,7 +1,47 @@
 {
- "updated": "2026-12-09 19:26 KST",
+ "updated": "2026-12-10 17:56 KST",
  "days": 3,
  "items": [
+  {
+   "code": "437730",
+   "name": "삼현",
+   "group": "놓친종목",
+   "date": "2026-12-10",
+   "title": "주식등의대량보유상황보고서(약식)",
+   "filer": "김수정",
+   "remark": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000299"
+  },
+  {
+   "code": "010060",
+   "name": "OCI홀딩스",
+   "group": "라운지",
+   "date": "2026-12-10",
+   "title": "주주명부폐쇄기간또는기준일설정",
+   "filer": "OCI홀딩스",
+   "remark": "유",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210800937"
+  },
+  {
+   "code": "010060",
+   "name": "OCI홀딩스",
+   "group": "라운지",
+   "date": "2026-12-10",
+   "title": "현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정",
+   "filer": "OCI홀딩스",
+   "remark": "유",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210800942"
+  },
+  {
+   "code": "000660",
+   "name": "SK하이닉스",
+   "group": "놓친종목",
+   "date": "2026-12-10",
+   "title": "주요사항보고서(자기주식처분결정)",
+   "filer": "SK하이닉스",
+   "remark": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000762"
+  },
   {
    "code": "353200",
    "name": "대덕전자",
