@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10 17:56 KST",
+ "updated": "2026-12-10 18:37 KST",
  "days": 3,
  "items": [
   {
@@ -11,6 +11,26 @@
    "filer": "김수정",
    "remark": "",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000299"
+  },
+  {
+   "code": "033100",
+   "name": "제룡전기",
+   "group": "형제",
+   "date": "2026-12-10",
+   "title": "수시공시의무관련사항(공정공시) (2026년 사업년도(제41기) 현금배당 계획)",
+   "filer": "제룡전기",
+   "remark": "코",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210900337"
+  },
+  {
+   "code": "033100",
+   "name": "제룡전기",
+   "group": "형제",
+   "date": "2026-12-10",
+   "title": "주주명부폐쇄기간또는기준일설정",
+   "filer": "제룡전기",
+   "remark": "코",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210900349"
   },
   {
    "code": "010060",
@@ -203,6 +223,16 @@
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000448"
   },
   {
+   "code": "373220",
+   "name": "LG에너지솔루션",
+   "group": "형제",
+   "date": "2026-12-08",
+   "title": "[기재정정]생산중단",
+   "filer": "LG에너지솔루션",
+   "remark": "유",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208800200"
+  },
+  {
    "code": "196170",
    "name": "알테오젠",
    "group": "라운지",
@@ -231,6 +261,16 @@
    "filer": "SK하이닉스",
    "remark": "유",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208800566"
+  },
+  {
+   "code": "373220",
+   "name": "LG에너지솔루션",
+   "group": "형제",
+   "date": "2026-12-07",
+   "title": "생산중단",
+   "filer": "LG에너지솔루션",
+   "remark": "유정",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800244"
   },
   {
    "code": "196170",
