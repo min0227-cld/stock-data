@@ -1,7 +1,177 @@
 {
- "updated": "2026-12-14 19:41 KST",
+ "updated": "2026-12-15 17:47 KST",
  "days": 3,
  "items": [
+  {
+   "code": "267260",
+   "name": "HD현대일렉트릭",
+   "group": "형제",
+   "date": "2026-12-15",
+   "title": "신규시설투자등",
+   "filer": "HD현대일렉트릭",
+   "remark": "유",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801543"
+  },
+  {
+   "code": "267260",
+   "name": "HD현대일렉트릭",
+   "group": "형제",
+   "date": "2026-12-15",
+   "title": "신규시설투자등",
+   "filer": "HD현대일렉트릭",
+   "remark": "유",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801540"
+  },
+  {
+   "code": "267260",
+   "name": "HD현대일렉트릭",
+   "group": "형제",
+   "date": "2026-12-15",
+   "title": "주주명부폐쇄기간또는기준일설정",
+   "filer": "HD현대일렉트릭",
+   "remark": "유",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801498"
+  },
+  {
+   "code": "267260",
+   "name": "HD현대일렉트릭",
+   "group": "형제",
+   "date": "2026-12-15",
+   "title": "동일인등출자계열회사와의상품ㆍ용역거래",
+   "filer": "HD현대일렉트릭",
+   "remark": "공",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000394"
+  },
+  {
+   "code": "218410",
+   "name": "RFHIC",
+   "group": "놓친종목",
+   "date": "2026-12-15",
+   "title": "주주명부폐쇄기간또는기준일설정",
+   "filer": "RFHIC",
+   "remark": "코",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215900218"
+  },
+  {
+   "code": "058610",
+   "name": "에스피지",
+   "group": "놓친종목",
+   "date": "2026-12-15",
+   "title": "현금ㆍ현물배당결정",
+   "filer": "에스피지",
+   "remark": "코",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215900146"
+  },
+  {
+   "code": "058610",
+   "name": "에스피지",
+   "group": "놓친종목",
+   "date": "2026-12-15",
+   "title": "주주명부폐쇄기간또는기준일설정",
+   "filer": "에스피지",
+   "remark": "코",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215900140"
+  },
+  {
+   "code": "042700",
+   "name": "한미반도체",
+   "group": "라운지",
+   "date": "2026-12-15",
+   "title": "주주명부폐쇄기간또는기준일설정",
+   "filer": "한미반도체",
+   "remark": "유",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215800156"
+  },
+  {
+   "code": "035420",
+   "name": "NAVER",
+   "group": "라운지",
+   "date": "2026-12-15",
+   "title": "[기재정정]주식매수선택권부여에관한신고",
+   "filer": "NAVER",
+   "remark": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000380"
+  },
+  {
+   "code": "035420",
+   "name": "NAVER",
+   "group": "라운지",
+   "date": "2026-12-15",
+   "title": "[기재정정]주식매수선택권부여에관한신고",
+   "filer": "NAVER",
+   "remark": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000377"
+  },
+  {
+   "code": "035420",
+   "name": "NAVER",
+   "group": "라운지",
+   "date": "2026-12-15",
+   "title": "[기재정정]주식매수선택권부여에관한신고",
+   "filer": "NAVER",
+   "remark": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000372"
+  },
+  {
+   "code": "035420",
+   "name": "NAVER",
+   "group": "라운지",
+   "date": "2026-12-15",
+   "title": "[기재정정]주식매수선택권부여에관한신고",
+   "filer": "NAVER",
+   "remark": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000361"
+  },
+  {
+   "code": "035420",
+   "name": "NAVER",
+   "group": "라운지",
+   "date": "2026-12-15",
+   "title": "[기재정정]주식매수선택권부여에관한신고",
+   "filer": "NAVER",
+   "remark": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000356"
+  },
+  {
+   "code": "005930",
+   "name": "삼성전자",
+   "group": "핵심",
+   "date": "2026-12-15",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "filer": "임봉근",
+   "remark": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000185"
+  },
+  {
+   "code": "005380",
+   "name": "현대차",
+   "group": "형제",
+   "date": "2026-12-15",
+   "title": "기타경영사항(자율공시) (배당기준일 변경 안내)",
+   "filer": "현대자동차",
+   "remark": "유",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801234"
+  },
+  {
+   "code": "005380",
+   "name": "현대차",
+   "group": "형제",
+   "date": "2026-12-15",
+   "title": "주주명부폐쇄기간또는기준일설정",
+   "filer": "현대자동차",
+   "remark": "유",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801156"
+  },
+  {
+   "code": "000660",
+   "name": "SK하이닉스",
+   "group": "놓친종목",
+   "date": "2026-12-15",
+   "title": "주주명부폐쇄기간또는기준일설정",
+   "filer": "SK하이닉스",
+   "remark": "유",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801205"
+  },
   {
    "code": "437730",
    "name": "삼현",
@@ -61,56 +231,6 @@
    "filer": "엘앤에프",
    "remark": "유",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214800429"
-  },
-  {
-   "code": "060720",
-   "name": "KH바텍",
-   "group": "라운지",
-   "date": "2026-12-11",
-   "title": "타인에대한채무보증결정",
-   "filer": "KH바텍",
-   "remark": "코",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211901176"
-  },
-  {
-   "code": "042700",
-   "name": "한미반도체",
-   "group": "라운지",
-   "date": "2026-12-11",
-   "title": "주요사항보고서(자기주식취득신탁계약체결결정)",
-   "filer": "한미반도체",
-   "remark": "",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000130"
-  },
-  {
-   "code": "035420",
-   "name": "NAVER",
-   "group": "라운지",
-   "date": "2026-12-11",
-   "title": "특수관계인과의내부거래",
-   "filer": "NAVER",
-   "remark": "공",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000388"
-  },
-  {
-   "code": "010120",
-   "name": "LS ELECTRIC",
-   "group": "핵심",
-   "date": "2026-12-11",
-   "title": "주주명부폐쇄기간또는기준일설정",
-   "filer": "엘에스일렉트릭",
-   "remark": "유",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800206"
-  },
-  {
-   "code": "005380",
-   "name": "현대차",
-   "group": "형제",
-   "date": "2026-12-11",
-   "title": "특수관계인으로부터기타유가증권매수",
-   "filer": "현대자동차",
-   "remark": "공",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000544"
   }
  ]
 }
