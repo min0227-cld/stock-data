@@ -1,137 +1,133 @@
 {
- "updated": "2026-12-16 10:58 KST",
+ "updated": "2026-12-16 11:41 KST",
  "families": [
   {
    "family": "반도체",
    "has_mine": true,
-   "hyung_r5": -7.09,
-   "dongsaeng_r5": -3.01,
-   "hyung_today": -0.98,
-   "dongsaeng_today": 0.72,
-   "above224": "0/5",
-   "signals": [
-    "동반 하락: 섹터 약세"
-   ],
+   "hyung_r5": -5.62,
+   "dongsaeng_r5": -1.14,
+   "hyung_today": 0.59,
+   "dongsaeng_today": 2.65,
+   "above224": "1/5",
+   "signals": [],
    "members": [
     {
      "role": "형",
      "code": "005930",
      "name": "삼성전자",
      "mine": true,
-     "close": 169700.0,
-     "chg_pct": -1.34,
-     "r5": -6.96,
-     "r20": -13.59,
-     "gap224_pct": -27.6,
-     "vol_x20": 0.34
+     "close": 171800.0,
+     "chg_pct": -0.12,
+     "r5": -5.81,
+     "r20": -12.53,
+     "gap224_pct": -26.8,
+     "vol_x20": 0.43
     },
     {
      "role": "형",
      "code": "000660",
      "name": "SK하이닉스",
      "mine": false,
-     "close": 1143000.0,
-     "chg_pct": -0.61,
-     "r5": -7.22,
-     "r20": -1.8,
-     "gap224_pct": -22.8,
-     "vol_x20": 0.29
+     "close": 1165000.0,
+     "chg_pct": 1.3,
+     "r5": -5.44,
+     "r20": 0.09,
+     "gap224_pct": -21.4,
+     "vol_x20": 0.38
     },
     {
      "role": "동생",
      "code": "042700",
      "name": "한미반도체",
      "mine": false,
-     "close": 167700.0,
-     "chg_pct": 3.45,
-     "r5": -1.7,
-     "r20": -1.24,
-     "gap224_pct": -30.7,
-     "vol_x20": 0.35
+     "close": 169500.0,
+     "chg_pct": 4.57,
+     "r5": -0.64,
+     "r20": -0.18,
+     "gap224_pct": -29.9,
+     "vol_x20": 0.48
     },
     {
      "role": "동생",
      "code": "036930",
      "name": "주성엔지니어링",
      "mine": false,
-     "close": 143400.0,
-     "chg_pct": -1.51,
-     "r5": -4.72,
-     "r20": -6.4,
-     "gap224_pct": -0.4,
-     "vol_x20": 0.23
+     "close": 146950.0,
+     "chg_pct": 0.93,
+     "r5": -2.36,
+     "r20": -4.08,
+     "gap224_pct": 2.0,
+     "vol_x20": 0.3
     },
     {
      "role": "동생",
      "code": "067310",
      "name": "하나마이크론",
      "mine": false,
-     "close": 22450.0,
-     "chg_pct": 0.22,
-     "r5": -2.6,
-     "r20": -6.07,
-     "gap224_pct": -37.9,
-     "vol_x20": 0.22
+     "close": 22950.0,
+     "chg_pct": 2.46,
+     "r5": -0.43,
+     "r20": -3.97,
+     "gap224_pct": -36.5,
+     "vol_x20": 0.31
     }
    ]
   },
   {
    "family": "기판",
    "has_mine": true,
-   "hyung_r5": -3.49,
-   "dongsaeng_r5": -6.5,
-   "hyung_today": 0.55,
-   "dongsaeng_today": -0.53,
-   "above224": "0/3",
-   "signals": [
-    "동반 하락: 섹터 약세"
-   ],
+   "hyung_r5": -0.85,
+   "dongsaeng_r5": -3.69,
+   "hyung_today": 3.31,
+   "dongsaeng_today": 2.46,
+   "above224": "1/3",
+   "signals": [],
    "members": [
     {
      "role": "형",
      "code": "009150",
      "name": "삼성전기",
      "mine": true,
-     "close": 912000.0,
-     "chg_pct": 0.55,
-     "r5": -3.49,
-     "r20": 11.22,
-     "gap224_pct": -14.0,
-     "vol_x20": 0.27
+     "close": 937000.0,
+     "chg_pct": 3.31,
+     "r5": -0.85,
+     "r20": 14.27,
+     "gap224_pct": -11.7,
+     "vol_x20": 0.38
     },
     {
      "role": "동생",
      "code": "353200",
      "name": "대덕전자",
      "mine": false,
-     "close": 79800.0,
-     "chg_pct": -2.09,
-     "r5": -8.17,
-     "r20": -3.74,
-     "gap224_pct": -23.3,
-     "vol_x20": 0.17
+     "close": 81500.0,
+     "chg_pct": 0.0,
+     "r5": -6.21,
+     "r20": -1.69,
+     "gap224_pct": -21.6,
+     "vol_x20": 0.26
     },
     {
      "role": "동생",
      "code": "222800",
      "name": "심텍",
      "mine": false,
-     "close": 98700.0,
-     "chg_pct": 1.02,
-     "r5": -4.82,
-     "r20": -10.52,
-     "gap224_pct": -0.4,
-     "vol_x20": 0.2
+     "close": 102500.0,
+     "chg_pct": 4.91,
+     "r5": -1.16,
+     "r20": -7.07,
+     "gap224_pct": 3.4,
+     "vol_x20": 0.39
     }
    ]
   },
   {
    "family": "2차전지",
    "has_mine": true,
-   "hyung_r5": 7.16,
-   "dongsaeng_r5": -6.25,
-   "hyung_today": 3.19,
-   "dongsaeng_today": -0.94,
+   "hyung_r5": 6.02,
+   "dongsaeng_r5": -6.38,
+   "hyung_today": 2.09,
+   "dongsaeng_today": -1.08,
    "above224": "0/3",
    "signals": [
     "동생 시차: 형이 먼저 오름, 동생 아직"
@@ -142,46 +138,46 @@
      "code": "373220",
      "name": "LG에너지솔루션",
      "mine": false,
-     "close": 361000.0,
-     "chg_pct": 4.18,
-     "r5": 8.9,
-     "r20": 17.59,
-     "gap224_pct": -4.3,
-     "vol_x20": 0.17
+     "close": 357000.0,
+     "chg_pct": 3.03,
+     "r5": 7.69,
+     "r20": 16.29,
+     "gap224_pct": -5.4,
+     "vol_x20": 0.21
     },
     {
      "role": "형",
      "code": "006400",
      "name": "삼성SDI",
      "mine": true,
-     "close": 486000.0,
-     "chg_pct": 2.21,
-     "r5": 5.42,
-     "r20": 10.33,
-     "gap224_pct": -0.6,
-     "vol_x20": 0.33
+     "close": 481000.0,
+     "chg_pct": 1.16,
+     "r5": 4.34,
+     "r20": 9.19,
+     "gap224_pct": -1.6,
+     "vol_x20": 0.44
     },
     {
      "role": "동생",
      "code": "066970",
      "name": "엘앤에프",
      "mine": false,
-     "close": 73500.0,
-     "chg_pct": -0.94,
-     "r5": -6.25,
-     "r20": -2.52,
-     "gap224_pct": -38.0,
-     "vol_x20": 0.16
+     "close": 73400.0,
+     "chg_pct": -1.08,
+     "r5": -6.38,
+     "r20": -2.65,
+     "gap224_pct": -38.1,
+     "vol_x20": 0.23
     }
    ]
   },
   {
    "family": "전력",
    "has_mine": true,
-   "hyung_r5": -1.19,
-   "dongsaeng_r5": -0.68,
-   "hyung_today": 1.06,
-   "dongsaeng_today": 0.64,
+   "hyung_r5": -0.63,
+   "dongsaeng_r5": 0.01,
+   "hyung_today": 1.63,
+   "dongsaeng_today": 1.34,
    "above224": "0/6",
    "signals": [],
    "members": [
@@ -190,82 +186,82 @@
      "code": "298040",
      "name": "효성중공업",
      "mine": false,
-     "close": 2115000.0,
-     "chg_pct": 1.98,
-     "r5": -0.38,
-     "r20": 24.71,
-     "gap224_pct": -23.0,
-     "vol_x20": 0.37
+     "close": 2126000.0,
+     "chg_pct": 2.51,
+     "r5": 0.14,
+     "r20": 25.35,
+     "gap224_pct": -22.6,
+     "vol_x20": 0.42
     },
     {
      "role": "형",
      "code": "267260",
      "name": "HD현대일렉트릭",
      "mine": false,
-     "close": 514000.0,
-     "chg_pct": 0.78,
-     "r5": 1.38,
-     "r20": 32.47,
-     "gap224_pct": -37.5,
-     "vol_x20": 0.34
+     "close": 519000.0,
+     "chg_pct": 1.76,
+     "r5": 2.37,
+     "r20": 33.76,
+     "gap224_pct": -36.9,
+     "vol_x20": 0.41
     },
     {
      "role": "형",
      "code": "010120",
      "name": "LS ELECTRIC",
      "mine": true,
-     "close": 145700.0,
-     "chg_pct": 0.41,
-     "r5": -4.58,
-     "r20": 24.21,
-     "gap224_pct": -20.6,
-     "vol_x20": 0.29
+     "close": 146000.0,
+     "chg_pct": 0.62,
+     "r5": -4.39,
+     "r20": 24.47,
+     "gap224_pct": -20.5,
+     "vol_x20": 0.33
     },
     {
      "role": "동생",
      "code": "033100",
      "name": "제룡전기",
      "mine": false,
-     "close": 38250.0,
-     "chg_pct": -0.26,
-     "r5": -2.8,
-     "r20": 3.94,
-     "gap224_pct": -21.0,
-     "vol_x20": 0.2
+     "close": 38500.0,
+     "chg_pct": 0.39,
+     "r5": -2.16,
+     "r20": 4.62,
+     "gap224_pct": -20.5,
+     "vol_x20": 0.23
     },
     {
      "role": "동생",
      "code": "103590",
      "name": "일진전기",
      "mine": false,
-     "close": 61900.0,
-     "chg_pct": 1.64,
-     "r5": 0.98,
-     "r20": 10.93,
-     "gap224_pct": -17.2,
-     "vol_x20": 0.25
+     "close": 62600.0,
+     "chg_pct": 2.79,
+     "r5": 2.12,
+     "r20": 12.19,
+     "gap224_pct": -16.2,
+     "vol_x20": 0.32
     },
     {
      "role": "동생",
      "code": "062040",
      "name": "산일전기",
      "mine": false,
-     "close": 131400.0,
-     "chg_pct": 0.54,
-     "r5": -0.23,
-     "r20": 14.66,
-     "gap224_pct": -27.4,
-     "vol_x20": 0.26
+     "close": 131800.0,
+     "chg_pct": 0.84,
+     "r5": 0.08,
+     "r20": 15.01,
+     "gap224_pct": -27.2,
+     "vol_x20": 0.3
     }
    ]
   },
   {
    "family": "자동차·로봇",
    "has_mine": true,
-   "hyung_r5": -0.67,
-   "dongsaeng_r5": 0.37,
-   "hyung_today": -1.69,
-   "dongsaeng_today": -7.46,
+   "hyung_r5": -0.73,
+   "dongsaeng_r5": 0.63,
+   "hyung_today": -1.72,
+   "dongsaeng_today": -7.21,
    "above224": "2/4",
    "signals": [],
    "members": [
@@ -274,24 +270,24 @@
      "code": "005380",
      "name": "현대차",
      "mine": false,
-     "close": 261500.0,
-     "chg_pct": -2.61,
-     "r5": -4.39,
-     "r20": -2.43,
-     "gap224_pct": -41.7,
-     "vol_x20": 0.28
+     "close": 263000.0,
+     "chg_pct": -2.05,
+     "r5": -3.84,
+     "r20": -1.87,
+     "gap224_pct": -41.4,
+     "vol_x20": 0.34
     },
     {
      "role": "형",
      "code": "012330",
      "name": "현대모비스",
      "mine": true,
-     "close": 389500.0,
-     "chg_pct": -0.76,
-     "r5": 3.04,
-     "r20": 8.95,
-     "gap224_pct": -13.2,
-     "vol_x20": 0.47
+     "close": 387000.0,
+     "chg_pct": -1.4,
+     "r5": 2.38,
+     "r20": 8.25,
+     "gap224_pct": -13.7,
+     "vol_x20": 0.56
     },
     {
      "role": "동생",
@@ -303,19 +299,19 @@
      "r5": 5.67,
      "r20": 37.01,
      "gap224_pct": 1.8,
-     "vol_x20": 0.78
+     "vol_x20": 0.94
     },
     {
      "role": "동생",
      "code": "108490",
      "name": "로보티즈",
      "mine": false,
-     "close": 270000.0,
-     "chg_pct": -6.57,
-     "r5": -4.93,
-     "r20": 11.57,
-     "gap224_pct": 0.5,
-     "vol_x20": 0.4
+     "close": 271500.0,
+     "chg_pct": -6.06,
+     "r5": -4.4,
+     "r20": 12.19,
+     "gap224_pct": 1.0,
+     "vol_x20": 0.47
     }
    ]
   }
