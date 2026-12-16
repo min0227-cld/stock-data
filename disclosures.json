@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 16:43 KST",
+ "updated": "2026-12-16 18:31 KST",
  "days": 3,
  "items": [
   {
@@ -123,6 +123,36 @@
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800512"
   },
   {
+   "code": "060720",
+   "name": "KH바텍",
+   "group": "라운지",
+   "date": "2026-12-16",
+   "title": "주주명부폐쇄기간또는기준일설정",
+   "filer": "KH바텍",
+   "remark": "코",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216901853"
+  },
+  {
+   "code": "035420",
+   "name": "NAVER",
+   "group": "라운지",
+   "date": "2026-12-16",
+   "title": "[기재정정]타인에대한채무보증결정",
+   "filer": "NAVER",
+   "remark": "유",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801844"
+  },
+  {
+   "code": "035420",
+   "name": "NAVER",
+   "group": "라운지",
+   "date": "2026-12-16",
+   "title": "[기재정정]장래사업ㆍ경영계획(공정공시)",
+   "filer": "NAVER",
+   "remark": "유",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801757"
+  },
+  {
    "code": "033100",
    "name": "제룡전기",
    "group": "형제",
@@ -161,6 +191,26 @@
    "filer": "동진쎄미켐",
    "remark": "코",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900798"
+  },
+  {
+   "code": "000990",
+   "name": "DB하이텍",
+   "group": "라운지",
+   "date": "2026-12-16",
+   "title": "[기재정정]특수관계인으로부터부동산매수",
+   "filer": "DB하이텍",
+   "remark": "공",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000441"
+  },
+  {
+   "code": "000990",
+   "name": "DB하이텍",
+   "group": "라운지",
+   "date": "2026-12-16",
+   "title": "[기재정정]유형자산취득결정",
+   "filer": "DB하이텍",
+   "remark": "유",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801869"
   },
   {
    "code": "000990",
