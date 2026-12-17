@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17 16:45 KST",
+ "updated": "2026-12-17 18:27 KST",
  "days": 3,
  "items": [
   {
@@ -61,6 +61,46 @@
    "filer": "현동석",
    "remark": "",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000379"
+  },
+  {
+   "code": "000660",
+   "name": "SK하이닉스",
+   "group": "놓친종목",
+   "date": "2026-12-17",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "filer": "김경훈",
+   "remark": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000584"
+  },
+  {
+   "code": "000660",
+   "name": "SK하이닉스",
+   "group": "놓친종목",
+   "date": "2026-12-17",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "filer": "이강욱",
+   "remark": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000579"
+  },
+  {
+   "code": "000660",
+   "name": "SK하이닉스",
+   "group": "놓친종목",
+   "date": "2026-12-17",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "filer": "안현",
+   "remark": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000575"
+  },
+  {
+   "code": "000660",
+   "name": "SK하이닉스",
+   "group": "놓친종목",
+   "date": "2026-12-17",
+   "title": "조회공시요구(풍문또는보도)에대한답변(미확정)",
+   "filer": "SK하이닉스",
+   "remark": "유",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800724"
   },
   {
    "code": "373220",
