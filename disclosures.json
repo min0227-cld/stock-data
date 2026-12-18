@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18 16:47 KST",
+ "updated": "2026-12-18 18:25 KST",
  "days": 3,
  "items": [
   {
@@ -61,6 +61,16 @@
    "filer": "현대모비스",
    "remark": "",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000022"
+  },
+  {
+   "code": "005930",
+   "name": "삼성전자",
+   "group": "핵심",
+   "date": "2026-12-18",
+   "title": "주식등의대량보유상황보고서(일반)",
+   "filer": "삼성물산",
+   "remark": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000460"
   },
   {
    "code": "005290",
