@@ -1,7 +1,77 @@
 {
- "updated": "2026-12-17 18:27 KST",
+ "updated": "2026-12-18 16:47 KST",
  "days": 3,
  "items": [
+  {
+   "code": "353200",
+   "name": "대덕전자",
+   "group": "라운지",
+   "date": "2026-12-18",
+   "title": "신규시설투자등",
+   "filer": "대덕전자",
+   "remark": "유",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800679"
+  },
+  {
+   "code": "298040",
+   "name": "효성중공업",
+   "group": "라운지",
+   "date": "2026-12-18",
+   "title": "단일판매ㆍ공급계약체결",
+   "filer": "효성중공업",
+   "remark": "유",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800784"
+  },
+  {
+   "code": "062040",
+   "name": "산일전기",
+   "group": "놓친종목",
+   "date": "2026-12-18",
+   "title": "단일판매ㆍ공급계약체결",
+   "filer": "산일전기",
+   "remark": "유",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800369"
+  },
+  {
+   "code": "012330",
+   "name": "현대모비스",
+   "group": "핵심",
+   "date": "2026-12-18",
+   "title": "[기재정정]주주총회소집결의",
+   "filer": "현대모비스",
+   "remark": "유",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800355"
+  },
+  {
+   "code": "012330",
+   "name": "현대모비스",
+   "group": "핵심",
+   "date": "2026-12-18",
+   "title": "주요사항보고서(자기주식처분결정)",
+   "filer": "현대모비스",
+   "remark": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000058"
+  },
+  {
+   "code": "012330",
+   "name": "현대모비스",
+   "group": "핵심",
+   "date": "2026-12-18",
+   "title": "[기재정정]주요사항보고서(회사분할결정)",
+   "filer": "현대모비스",
+   "remark": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000022"
+  },
+  {
+   "code": "005290",
+   "name": "동진쎄미켐",
+   "group": "라운지",
+   "date": "2026-12-18",
+   "title": "타법인주식및출자증권취득결정",
+   "filer": "동진쎄미켐",
+   "remark": "코",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900668"
+  },
   {
    "code": "373220",
    "name": "LG에너지솔루션",
@@ -491,66 +561,6 @@
    "filer": "SK하이닉스",
    "remark": "유",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801205"
-  },
-  {
-   "code": "437730",
-   "name": "삼현",
-   "group": "놓친종목",
-   "date": "2026-12-14",
-   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-   "filer": "이재국",
-   "remark": "",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214000383"
-  },
-  {
-   "code": "119850",
-   "name": "지엔씨에너지",
-   "group": "라운지",
-   "date": "2026-12-14",
-   "title": "주주명부폐쇄기간또는기준일설정",
-   "filer": "지엔씨에너지",
-   "remark": "코",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214901091"
-  },
-  {
-   "code": "067310",
-   "name": "하나마이크론",
-   "group": "라운지",
-   "date": "2026-12-14",
-   "title": "주주명부폐쇄기간또는기준일설정",
-   "filer": "하나마이크론",
-   "remark": "코",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214900773"
-  },
-  {
-   "code": "067310",
-   "name": "하나마이크론",
-   "group": "라운지",
-   "date": "2026-12-14",
-   "title": "현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정",
-   "filer": "하나마이크론",
-   "remark": "코",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214900688"
-  },
-  {
-   "code": "066970",
-   "name": "엘앤에프",
-   "group": "라운지",
-   "date": "2026-12-14",
-   "title": "유상증자또는주식관련사채등의발행결과(자율공시)",
-   "filer": "엘앤에프",
-   "remark": "유",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214800436"
-  },
-  {
-   "code": "066970",
-   "name": "엘앤에프",
-   "group": "라운지",
-   "date": "2026-12-14",
-   "title": "유상증자또는주식관련사채등의발행결과(자율공시)",
-   "filer": "엘앤에프",
-   "remark": "유",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214800429"
   }
  ]
 }

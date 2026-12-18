@@ -1,62 +1,62 @@
 {
- "updated": "2026-12-17 18:26 KST",
+ "updated": "2026-12-18 16:45 KST",
  "unit": "억원",
  "errors": [
-  "코스피 업종: 20261217-20261217: 코스피 2.26 vs 1.69; 20261216-20261217: 코스피 2.87 vs 1.69"
+  "코스피 업종: 20261218-20261218: 코스피 -0.06 vs 0.24; 20261217-20261218: 코스피 2.20 vs 0.24"
  ],
  "flows": {
   "코스피": {
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "외국인": {
-    "today": -4327,
-    "sum5": -77534,
-    "sum20": -75865,
-    "streak": -10
+    "today": -2996,
+    "sum5": -53862,
+    "sum20": -67837,
+    "streak": -11
    },
    "기관": {
-    "today": 8417,
-    "sum5": 12496,
-    "sum20": 13337,
-    "streak": 4
+    "today": 4226,
+    "sum5": 21899,
+    "sum20": 26891,
+    "streak": 5
    },
    "개인": {
-    "today": -4301,
-    "sum5": 29395,
-    "sum20": -77416,
-    "streak": -2
+    "today": -1938,
+    "sum5": 4210,
+    "sum20": -94723,
+    "streak": -3
    },
    "연기금": {
-    "today": 956,
-    "sum5": 4323,
-    "sum20": 21800,
-    "streak": 1
+    "today": 8,
+    "sum5": 1639,
+    "sum20": 20963,
+    "streak": 2
    }
   },
   "코스닥": {
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "외국인": {
-    "today": 334,
-    "sum5": -5051,
-    "sum20": -550,
-    "streak": 1
+    "today": 717,
+    "sum5": -1693,
+    "sum20": 2105,
+    "streak": 2
    },
    "기관": {
-    "today": 893,
-    "sum5": 1049,
-    "sum20": 10495,
-    "streak": 1
+    "today": 1053,
+    "sum5": 3440,
+    "sum20": 12614,
+    "streak": 2
    },
    "개인": {
-    "today": -1336,
-    "sum5": 4263,
-    "sum20": -9900,
-    "streak": -1
+    "today": -1469,
+    "sum5": -1112,
+    "sum20": -14213,
+    "streak": -2
    },
    "연기금": {
-    "today": 288,
-    "sum5": 1268,
-    "sum20": 3147,
-    "streak": 4
+    "today": 292,
+    "sum5": 1748,
+    "sum20": 3389,
+    "streak": 5
    }
   }
  },
@@ -66,243 +66,243 @@
     {
      "code": "000660",
      "name": "SK하이닉스",
-     "net": 553
+     "net": 334
     },
     {
-     "code": "009150",
-     "name": "삼성전기",
-     "net": 473
+     "code": "028050",
+     "name": "삼성E&A",
+     "net": 209
     },
     {
-     "code": "005935",
-     "name": "삼성전자우",
-     "net": 362
+     "code": "017670",
+     "name": "SK텔레콤",
+     "net": 181
     },
     {
-     "code": "018260",
-     "name": "삼성에스디에스",
-     "net": 224
+     "code": "010120",
+     "name": "LS ELECTRIC",
+     "net": 150
     },
     {
-     "code": "064400",
-     "name": "LG씨엔에스",
-     "net": 220
+     "code": "034020",
+     "name": "두산에너빌리티",
+     "net": 120
     }
    ],
    "sell": [
     {
+     "code": "005935",
+     "name": "삼성전자우",
+     "net": -1383
+    },
+    {
      "code": "005930",
      "name": "삼성전자",
-     "net": -3934
+     "net": -796
+    },
+    {
+     "code": "012330",
+     "name": "현대모비스",
+     "net": -483
     },
     {
      "code": "034730",
      "name": "SK",
-     "net": -239
+     "net": -203
     },
     {
-     "code": "402340",
-     "name": "SK스퀘어",
-     "net": -194
-    },
-    {
-     "code": "373220",
-     "name": "LG에너지솔루션",
-     "net": -179
-    },
-    {
-     "code": "001450",
-     "name": "현대해상",
-     "net": -175
+     "code": "066570",
+     "name": "LG전자",
+     "net": -191
     }
    ]
   },
   "기관": {
    "buy": [
     {
-     "code": "005930",
-     "name": "삼성전자",
-     "net": 3329
-    },
-    {
      "code": "000660",
      "name": "SK하이닉스",
-     "net": 2495
+     "net": 1365
     },
     {
-     "code": "066570",
-     "name": "LG전자",
-     "net": 404
-    },
-    {
-     "code": "402340",
-     "name": "SK스퀘어",
-     "net": 338
+     "code": "012330",
+     "name": "현대모비스",
+     "net": 1045
     },
     {
      "code": "009150",
      "name": "삼성전기",
-     "net": 328
+     "net": 468
+    },
+    {
+     "code": "066570",
+     "name": "LG전자",
+     "net": 273
+    },
+    {
+     "code": "086280",
+     "name": "현대글로비스",
+     "net": 235
     }
    ],
    "sell": [
     {
-     "code": "005935",
-     "name": "삼성전자우",
-     "net": -376
+     "code": "005930",
+     "name": "삼성전자",
+     "net": -621
     },
     {
      "code": "006400",
      "name": "삼성SDI",
-     "net": -326
-    },
-    {
-     "code": "012450",
-     "name": "한화에어로스페이스",
-     "net": -203
-    },
-    {
-     "code": "005380",
-     "name": "현대차",
-     "net": -180
+     "net": -201
     },
     {
      "code": "003230",
      "name": "삼양식품",
-     "net": -166
+     "net": -136
+    },
+    {
+     "code": "207940",
+     "name": "삼성바이오로직스",
+     "net": -113
+    },
+    {
+     "code": "278470",
+     "name": "에이피알",
+     "net": -101
     }
    ]
   }
  },
  "sectors": {
   "check": {
-   "date": "2026-12-17",
-   "kospi_chg_from_summary": 1.69,
+   "date": "2026-12-18",
+   "kospi_chg_from_summary": 0.24,
    "tried": null
   },
   "KRX 테마": {
-   "date": "2026-12-17",
-   "window": "20261217-20261217",
+   "date": "2026-12-18",
+   "window": "20261218-20261218",
    "all": [
     {
-     "name": "KRX 반도체 Top 15",
-     "chg_pct": 4.32
-    },
-    {
-     "name": "KRX AI 반도체 지수",
-     "chg_pct": 4.07
-    },
-    {
-     "name": "KRX K-AI 반도체TOP2+ 지수",
-     "chg_pct": 3.35
-    },
-    {
-     "name": "KRX 코리아 소버린 AI 지수",
-     "chg_pct": 2.83
-    },
-    {
-     "name": "코스피 200 기후변화지수",
-     "chg_pct": 2.47
-    },
-    {
-     "name": "KRX 300 기후변화지수",
-     "chg_pct": 2.44
-    },
-    {
-     "name": "KRX 인터넷 TOP 10 지수",
-     "chg_pct": 2.3
-    },
-    {
-     "name": "KRX 블루칩 25",
-     "chg_pct": 2.27
-    },
-    {
-     "name": "코스닥 150 거버넌스 지수",
-     "chg_pct": 2.25
-    },
-    {
-     "name": "KRX/S&P 탄소효율 그린뉴딜지수",
-     "chg_pct": 2.13
-    },
-    {
-     "name": "코스피 우선주 지수",
-     "chg_pct": 1.79
-    },
-    {
-     "name": "KRX 프라임 오피스 리츠 지수",
-     "chg_pct": 1.75
-    },
-    {
-     "name": "KRX-Akros AI 전력인프라 지수",
-     "chg_pct": 1.75
-    },
-    {
-     "name": "KRX Eco Leaders 100",
-     "chg_pct": 1.7
-    },
-    {
-     "name": "KRX 부동산리츠인프라 지수",
-     "chg_pct": 1.59
-    },
-    {
-     "name": "KRX Governance Leaders 100",
-     "chg_pct": 1.57
-    },
-    {
-     "name": "KRX 삼성전자 SK하이닉스 미국채 혼합지수",
-     "chg_pct": 1.55
-    },
-    {
-     "name": "KRX 기후변화 솔루션지수",
-     "chg_pct": 1.46
-    },
-    {
-     "name": "코스닥 TOP 10 지수",
-     "chg_pct": 1.3
-    },
-    {
-     "name": "코스닥 TOP 15 지수",
-     "chg_pct": 1.22
-    },
-    {
      "name": "KRX K-AI 바이오테크코스닥 지수",
-     "chg_pct": 0.72
-    },
-    {
-     "name": "KRX 기술이전 바이오 지수",
-     "chg_pct": 0.51
-    },
-    {
-     "name": "KRX 바이오 TOP 10 지수",
-     "chg_pct": 0.33
-    },
-    {
-     "name": "KRX BBIG 지수",
-     "chg_pct": -0.34
-    },
-    {
-     "name": "KRX K-AI 2차전지 지수",
-     "chg_pct": -0.74
-    },
-    {
-     "name": "KRX 전기차 Top 15",
-     "chg_pct": -0.79
+     "chg_pct": 4.26
     },
     {
      "name": "KRX 조선 TOP10 지수",
-     "chg_pct": -0.95
+     "chg_pct": 3.67
     },
     {
-     "name": "KRX 2차전지 TOP 10 지수",
-     "chg_pct": -0.96
+     "name": "KRX 기술이전 바이오 지수",
+     "chg_pct": 3.38
+    },
+    {
+     "name": "코스닥 150 거버넌스 지수",
+     "chg_pct": 1.09
+    },
+    {
+     "name": "KRX 인터넷 TOP 10 지수",
+     "chg_pct": 0.92
+    },
+    {
+     "name": "KRX 기후변화 솔루션지수",
+     "chg_pct": 0.92
+    },
+    {
+     "name": "KRX Eco Leaders 100",
+     "chg_pct": 0.65
+    },
+    {
+     "name": "KRX 전기차 Top 15",
+     "chg_pct": 0.61
+    },
+    {
+     "name": "KRX Governance Leaders 100",
+     "chg_pct": 0.32
+    },
+    {
+     "name": "코스닥 TOP 10 지수",
+     "chg_pct": 0.29
+    },
+    {
+     "name": "코스닥 TOP 15 지수",
+     "chg_pct": 0.14
+    },
+    {
+     "name": "KRX 코리아 소버린 AI 지수",
+     "chg_pct": 0.14
+    },
+    {
+     "name": "KRX/S&P 탄소효율 그린뉴딜지수",
+     "chg_pct": 0.12
     },
     {
      "name": "KRX 게임 TOP 10 지수",
-     "chg_pct": -1.01
+     "chg_pct": 0.08
+    },
+    {
+     "name": "코스피 우선주 지수",
+     "chg_pct": 0.04
+    },
+    {
+     "name": "KRX 바이오 TOP 10 지수",
+     "chg_pct": 0.03
+    },
+    {
+     "name": "KRX 블루칩 25",
+     "chg_pct": 0.02
+    },
+    {
+     "name": "KRX 300 기후변화지수",
+     "chg_pct": 0.0
+    },
+    {
+     "name": "코스피 200 기후변화지수",
+     "chg_pct": -0.03
+    },
+    {
+     "name": "KRX-Akros AI 전력인프라 지수",
+     "chg_pct": -0.03
     },
     {
      "name": "KRX K-AI 방산TOP5+ 지수",
-     "chg_pct": -1.51
+     "chg_pct": -0.08
+    },
+    {
+     "name": "KRX BBIG 지수",
+     "chg_pct": -0.15
+    },
+    {
+     "name": "KRX 2차전지 TOP 10 지수",
+     "chg_pct": -0.33
+    },
+    {
+     "name": "KRX 삼성전자 SK하이닉스 미국채 혼합지수",
+     "chg_pct": -0.34
+    },
+    {
+     "name": "KRX K-AI 반도체TOP2+ 지수",
+     "chg_pct": -0.54
+    },
+    {
+     "name": "KRX 반도체 Top 15",
+     "chg_pct": -0.62
+    },
+    {
+     "name": "KRX K-AI 2차전지 지수",
+     "chg_pct": -0.67
+    },
+    {
+     "name": "KRX AI 반도체 지수",
+     "chg_pct": -0.7
+    },
+    {
+     "name": "KRX 부동산리츠인프라 지수",
+     "chg_pct": -1.33
+    },
+    {
+     "name": "KRX 프라임 오피스 리츠 지수",
+     "chg_pct": -1.55
     }
    ]
   }
