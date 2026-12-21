@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21 17:02 KST",
+ "updated": "2026-12-21 18:37 KST",
  "days": 3,
  "items": [
   {
@@ -31,6 +31,16 @@
    "filer": "엘에스일렉트릭",
    "remark": "유",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800125"
+  },
+  {
+   "code": "000660",
+   "name": "SK하이닉스",
+   "group": "놓친종목",
+   "date": "2026-12-21",
+   "title": "자기주식취득결과보고서",
+   "filer": "SK하이닉스",
+   "remark": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000336"
   },
   {
    "code": "353200",
