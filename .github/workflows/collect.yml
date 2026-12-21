@@ -4,6 +4,7 @@ on:
     - cron: "*/30 0-6 * * 1-5"   # 평일 장중 (한국 09:00~15:30) 30분마다
     - cron: "40 6 * * 1-5"       # 평일 장 마감 뒤 (한국 15:40). GitHub 예약은 늦게 돌 수 있음
     - cron: "40 8 * * 1-5"       # 한 번 더 (한국 17:40) — 수급·지수 마감값 확보용
+    - cron: "30 21 * * 0-4"      # 다음 날 새벽 (한국 화~토 06:30) — 전날 확정치로 다시 받기 (넥스트레이드 08:00 전)
   workflow_dispatch: {}          # 수동 실행 버튼
 permissions:
   contents: write
@@ -25,28 +26,28 @@ jobs:
         continue-on-error: true
         run: python family.py
       - name: 수급 (장 마감 뒤와 수동 실행 때만)
-        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '40 6 * * 1-5' || github.event.schedule == '40 8 * * 1-5'
+        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '40 6 * * 1-5' || github.event.schedule == '40 8 * * 1-5' || github.event.schedule == '30 21 * * 0-4'
         continue-on-error: true
         env:
           KRX_ID: ${{ secrets.KRX_ID }}
           KRX_PW: ${{ secrets.KRX_PW }}
         run: python flows.py
       - name: PER·PBR (장 마감 뒤와 수동 실행 때만)
-        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '40 6 * * 1-5' || github.event.schedule == '40 8 * * 1-5'
+        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '40 6 * * 1-5' || github.event.schedule == '40 8 * * 1-5' || github.event.schedule == '30 21 * * 0-4'
         continue-on-error: true
         env:
           KRX_ID: ${{ secrets.KRX_ID }}
           KRX_PW: ${{ secrets.KRX_PW }}
         run: python fundamentals.py
       - name: 시장 수급·업종 (장 마감 뒤와 수동 실행 때만)
-        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '40 6 * * 1-5' || github.event.schedule == '40 8 * * 1-5'
+        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '40 6 * * 1-5' || github.event.schedule == '40 8 * * 1-5' || github.event.schedule == '30 21 * * 0-4'
         continue-on-error: true
         env:
           KRX_ID: ${{ secrets.KRX_ID }}
           KRX_PW: ${{ secrets.KRX_PW }}
         run: python market.py
       - name: 시총 대비 수급 스크리너 (장 마감 뒤와 수동 실행 때만)
-        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '40 6 * * 1-5' || github.event.schedule == '40 8 * * 1-5'
+        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '40 6 * * 1-5' || github.event.schedule == '40 8 * * 1-5' || github.event.schedule == '30 21 * * 0-4'
         continue-on-error: true
         timeout-minutes: 10
         env:
@@ -54,7 +55,7 @@ jobs:
           KRX_PW: ${{ secrets.KRX_PW }}
         run: python screener.py
       - name: 공시 (장 마감 뒤와 수동 실행 때만, DART_API_KEY 필요)
-        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '40 6 * * 1-5' || github.event.schedule == '40 8 * * 1-5'
+        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '40 6 * * 1-5' || github.event.schedule == '40 8 * * 1-5' || github.event.schedule == '30 21 * * 0-4'
         continue-on-error: true
         env:
           DART_API_KEY: ${{ secrets.DART_API_KEY }}
