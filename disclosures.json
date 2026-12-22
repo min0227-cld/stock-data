@@ -1,7 +1,27 @@
 {
- "updated": "2026-12-22 16:50 KST",
+ "updated": "2026-12-22 18:26 KST",
  "days": 3,
  "items": [
+  {
+   "code": "437730",
+   "name": "삼현",
+   "group": "놓친종목",
+   "date": "2026-12-22",
+   "title": "주주명부폐쇄기간또는기준일설정",
+   "filer": "삼현",
+   "remark": "코",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222900826"
+  },
+  {
+   "code": "298040",
+   "name": "효성중공업",
+   "group": "라운지",
+   "date": "2026-12-22",
+   "title": "[기재정정]단일판매ㆍ공급계약체결",
+   "filer": "효성중공업",
+   "remark": "유",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800781"
+  },
   {
    "code": "066970",
    "name": "엘앤에프",
