@@ -1,6 +1,196 @@
 {
- "updated": "2026-12-22 07:04 KST",
+ "updated": "2026-12-22 16:50 KST",
  "days": 3,
- "items": [],
- "error": "<urlopen error timed out>"
+ "items": [
+  {
+   "code": "066970",
+   "name": "엘앤에프",
+   "group": "라운지",
+   "date": "2026-12-22",
+   "title": "[기재정정]자기교환사채만기전취득결정",
+   "filer": "엘앤에프",
+   "remark": "유",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800569"
+  },
+  {
+   "code": "000660",
+   "name": "SK하이닉스",
+   "group": "놓친종목",
+   "date": "2026-12-22",
+   "title": "특수관계인에대한증여",
+   "filer": "SK하이닉스",
+   "remark": "공",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000515"
+  },
+  {
+   "code": "000660",
+   "name": "SK하이닉스",
+   "group": "놓친종목",
+   "date": "2026-12-22",
+   "title": "특수관계인에대한부동산임대",
+   "filer": "SK하이닉스",
+   "remark": "공",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000511"
+  },
+  {
+   "code": "000660",
+   "name": "SK하이닉스",
+   "group": "놓친종목",
+   "date": "2026-12-22",
+   "title": "특수관계인에대한부동산임대",
+   "filer": "SK하이닉스",
+   "remark": "공",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000509"
+  },
+  {
+   "code": "000660",
+   "name": "SK하이닉스",
+   "group": "놓친종목",
+   "date": "2026-12-22",
+   "title": "동일인등출자계열회사와의상품ㆍ용역거래",
+   "filer": "SK하이닉스",
+   "remark": "공",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000498"
+  },
+  {
+   "code": "000660",
+   "name": "SK하이닉스",
+   "group": "놓친종목",
+   "date": "2026-12-22",
+   "title": "동일인등출자계열회사와의상품ㆍ용역거래",
+   "filer": "SK하이닉스",
+   "remark": "공",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000481"
+  },
+  {
+   "code": "000660",
+   "name": "SK하이닉스",
+   "group": "놓친종목",
+   "date": "2026-12-22",
+   "title": "동일인등출자계열회사와의상품ㆍ용역거래변경",
+   "filer": "SK하이닉스",
+   "remark": "공",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000475"
+  },
+  {
+   "code": "000660",
+   "name": "SK하이닉스",
+   "group": "놓친종목",
+   "date": "2026-12-22",
+   "title": "동일인등출자계열회사와의상품ㆍ용역거래",
+   "filer": "SK하이닉스",
+   "remark": "공",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000469"
+  },
+  {
+   "code": "000660",
+   "name": "SK하이닉스",
+   "group": "놓친종목",
+   "date": "2026-12-22",
+   "title": "동일인등출자계열회사와의상품ㆍ용역거래변경",
+   "filer": "SK하이닉스",
+   "remark": "공",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000461"
+  },
+  {
+   "code": "000660",
+   "name": "SK하이닉스",
+   "group": "놓친종목",
+   "date": "2026-12-22",
+   "title": "동일인등출자계열회사와의상품ㆍ용역거래",
+   "filer": "SK하이닉스",
+   "remark": "공",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000456"
+  },
+  {
+   "code": "000660",
+   "name": "SK하이닉스",
+   "group": "놓친종목",
+   "date": "2026-12-22",
+   "title": "동일인등출자계열회사와의상품ㆍ용역거래",
+   "filer": "SK하이닉스",
+   "remark": "공",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000452"
+  },
+  {
+   "code": "000660",
+   "name": "SK하이닉스",
+   "group": "놓친종목",
+   "date": "2026-12-22",
+   "title": "동일인등출자계열회사와의상품ㆍ용역거래",
+   "filer": "SK하이닉스",
+   "remark": "공",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000445"
+  },
+  {
+   "code": "000660",
+   "name": "SK하이닉스",
+   "group": "놓친종목",
+   "date": "2026-12-22",
+   "title": "동일인등출자계열회사와의상품ㆍ용역거래",
+   "filer": "SK하이닉스",
+   "remark": "공",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000434"
+  },
+  {
+   "code": "000660",
+   "name": "SK하이닉스",
+   "group": "놓친종목",
+   "date": "2026-12-22",
+   "title": "동일인등출자계열회사와의상품ㆍ용역거래",
+   "filer": "SK하이닉스",
+   "remark": "공",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000415"
+  },
+  {
+   "code": "000660",
+   "name": "SK하이닉스",
+   "group": "놓친종목",
+   "date": "2026-12-22",
+   "title": "특수관계인과의내부거래",
+   "filer": "SK하이닉스",
+   "remark": "공",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000403"
+  },
+  {
+   "code": "066970",
+   "name": "엘앤에프",
+   "group": "라운지",
+   "date": "2026-12-21",
+   "title": "주식등의대량보유상황보고서(일반)",
+   "filer": "새로닉스",
+   "remark": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000164"
+  },
+  {
+   "code": "012330",
+   "name": "현대모비스",
+   "group": "핵심",
+   "date": "2026-12-21",
+   "title": "자기주식처분결과보고서",
+   "filer": "현대모비스",
+   "remark": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000061"
+  },
+  {
+   "code": "010120",
+   "name": "LS ELECTRIC",
+   "group": "핵심",
+   "date": "2026-12-21",
+   "title": "[기재정정]단일판매ㆍ공급계약체결",
+   "filer": "엘에스일렉트릭",
+   "remark": "유",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800125"
+  },
+  {
+   "code": "000660",
+   "name": "SK하이닉스",
+   "group": "놓친종목",
+   "date": "2026-12-21",
+   "title": "자기주식취득결과보고서",
+   "filer": "SK하이닉스",
+   "remark": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000336"
+  }
+ ]
 }
