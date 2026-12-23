@@ -1,7 +1,37 @@
 {
- "updated": "2026-12-23 07:04 KST",
+ "updated": "2026-12-23 16:49 KST",
  "days": 3,
  "items": [
+  {
+   "code": "033100",
+   "name": "제룡전기",
+   "group": "형제",
+   "date": "2026-12-23",
+   "title": "단일판매ㆍ공급계약체결",
+   "filer": "제룡전기",
+   "remark": "코",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223900414"
+  },
+  {
+   "code": "010120",
+   "name": "LS ELECTRIC",
+   "group": "핵심",
+   "date": "2026-12-23",
+   "title": "[기재정정]단일판매ㆍ공급계약체결",
+   "filer": "엘에스일렉트릭",
+   "remark": "유",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800475"
+  },
+  {
+   "code": "010060",
+   "name": "OCI홀딩스",
+   "group": "라운지",
+   "date": "2026-12-23",
+   "title": "금전대여결정",
+   "filer": "OCI홀딩스",
+   "remark": "유",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800391"
+  },
   {
    "code": "437730",
    "name": "삼현",
