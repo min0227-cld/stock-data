@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-23 16:49 KST",
+ "updated": "2026-12-23 18:26 KST",
  "days": 3,
  "items": [
+  {
+   "code": "036930",
+   "name": "주성엔지니어링",
+   "group": "라운지",
+   "date": "2026-12-23",
+   "title": "주식매수선택권부여에관한신고",
+   "filer": "주성엔지니어링",
+   "remark": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000757"
+  },
   {
    "code": "033100",
    "name": "제룡전기",
