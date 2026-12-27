@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25 18:22 KST",
+ "updated": "2026-12-28 07:00 KST",
  "unit": "억원",
  "errors": [],
  "flows": {
@@ -175,9 +175,9 @@
  "sectors": {
   "check": {
    "date": "2026-12-24",
-   "kospi_chg_from_summary": 0.48,
+   "kospi_chg_from_summary": 0.44,
    "tried": [
-    "20261224-20261224: 코스피 0.44 vs 0.48"
+    "20261224-20261224: 코스피 0.44 vs 0.44"
    ]
   },
   "코스피 업종": {
