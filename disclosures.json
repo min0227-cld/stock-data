@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 17:06 KST",
+ "updated": "2026-12-28 18:38 KST",
  "days": 3,
  "items": [
   {
@@ -37,6 +37,16 @@
    "name": "알테오젠",
    "group": "라운지",
    "date": "2026-12-28",
+   "title": "[기재정정]회사합병결정(종속회사의주요경영사항)",
+   "filer": "알테오젠",
+   "remark": "코",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900746"
+  },
+  {
+   "code": "196170",
+   "name": "알테오젠",
+   "group": "라운지",
+   "date": "2026-12-28",
    "title": "[기재정정]주요사항보고서(회사합병결정)",
    "filer": "알테오젠",
    "remark": "",
@@ -61,6 +71,16 @@
    "filer": "브이엠",
    "remark": "코",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900282"
+  },
+  {
+   "code": "066970",
+   "name": "엘앤에프",
+   "group": "라운지",
+   "date": "2026-12-28",
+   "title": "[첨부정정]주요사항보고서(전환사채권발행결정)",
+   "filer": "엘앤에프",
+   "remark": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000536"
   },
   {
    "code": "042700",
