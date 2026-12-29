@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29 07:02 KST",
+ "updated": "2026-12-29 16:56 KST",
  "stocks": [
   {
    "code": "005930",
@@ -7,9 +7,9 @@
    "group": "핵심",
    "bps": 63997.0,
    "eps": 6605.0,
-   "per": 27.06,
-   "pbr": 2.79,
-   "div_pct": 0.93,
+   "per": 27.42,
+   "pbr": 2.83,
+   "div_pct": 0.92,
    "roe_trailing_pct": 10.3
   },
   {
@@ -18,8 +18,8 @@
    "group": "핵심",
    "bps": 126302.0,
    "eps": 9345.0,
-   "per": 98.13,
-   "pbr": 7.26,
+   "per": 98.56,
+   "pbr": 7.29,
    "div_pct": 0.26,
    "roe_trailing_pct": 7.4
   },
@@ -30,7 +30,7 @@
    "bps": 272485.0,
    "eps": 0.0,
    "per": null,
-   "pbr": 1.54,
+   "pbr": 1.73,
    "div_pct": 0.0,
    "roe_trailing_pct": 0.0
   },
@@ -40,9 +40,9 @@
    "group": "핵심",
    "bps": 13920.0,
    "eps": 1929.0,
-   "per": 79.42,
-   "pbr": 11.01,
-   "div_pct": 0.39,
+   "per": 83.77,
+   "pbr": 11.61,
+   "div_pct": 0.37,
    "roe_trailing_pct": 13.9
   },
   {
@@ -51,9 +51,9 @@
    "group": "핵심",
    "bps": 551325.0,
    "eps": 40861.0,
-   "per": 11.03,
-   "pbr": 0.82,
-   "div_pct": 1.44,
+   "per": 11.33,
+   "pbr": 0.84,
+   "div_pct": 1.4,
    "roe_trailing_pct": 7.4
   },
   {
@@ -62,8 +62,8 @@
    "group": "놓친종목",
    "bps": 171751.0,
    "eps": 62044.0,
-   "per": 18.28,
-   "pbr": 6.6,
+   "per": 18.65,
+   "pbr": 6.74,
    "div_pct": 0.26,
    "roe_trailing_pct": 36.1
   },
@@ -73,8 +73,8 @@
    "group": "놓친종목",
    "bps": 4168.0,
    "eps": 307.0,
-   "per": 259.61,
-   "pbr": 19.12,
+   "per": 261.24,
+   "pbr": 19.24,
    "div_pct": 0.06,
    "roe_trailing_pct": 7.4
   },
@@ -84,8 +84,8 @@
    "group": "놓친종목",
    "bps": 21707.0,
    "eps": 385.0,
-   "per": 744.16,
-   "pbr": 13.2,
+   "per": 748.05,
+   "pbr": 13.27,
    "div_pct": 0.0,
    "roe_trailing_pct": 1.8
   },
@@ -95,9 +95,9 @@
    "group": "놓친종목",
    "bps": 11633.0,
    "eps": 412.0,
-   "per": 261.89,
-   "pbr": 9.28,
-   "div_pct": 0.23,
+   "per": 271.12,
+   "pbr": 9.6,
+   "div_pct": 0.22,
    "roe_trailing_pct": 3.5
   },
   {
@@ -117,9 +117,9 @@
    "group": "놓친종목",
    "bps": 13376.0,
    "eps": 1131.0,
-   "per": 83.2,
-   "pbr": 7.03,
-   "div_pct": 0.43,
+   "per": 80.99,
+   "pbr": 6.85,
+   "div_pct": 0.44,
    "roe_trailing_pct": 8.5
   },
   {
@@ -129,7 +129,7 @@
    "bps": 15419.0,
    "eps": 0.0,
    "per": null,
-   "pbr": 6.39,
+   "pbr": 6.51,
    "div_pct": 0.1,
    "roe_trailing_pct": 0.0
   },
@@ -139,8 +139,8 @@
    "group": "놓친종목",
    "bps": 6824.0,
    "eps": 1135.0,
-   "per": 31.23,
-   "pbr": 5.19,
+   "per": 31.59,
+   "pbr": 5.25,
    "div_pct": 0.0,
    "roe_trailing_pct": 16.6
   },
@@ -150,9 +150,9 @@
    "group": "놓친종목",
    "bps": 19269.0,
    "eps": 4901.0,
-   "per": 27.2,
-   "pbr": 6.92,
-   "div_pct": 0.94,
+   "per": 29.08,
+   "pbr": 7.4,
+   "div_pct": 0.88,
    "roe_trailing_pct": 25.4
   },
   {
@@ -161,9 +161,9 @@
    "group": "라운지",
    "bps": 13535.0,
    "eps": 2565.0,
-   "per": 11.44,
-   "pbr": 2.17,
-   "div_pct": 0.51,
+   "per": 12.5,
+   "pbr": 2.37,
+   "div_pct": 0.47,
    "roe_trailing_pct": 19.0
   },
   {
@@ -172,8 +172,8 @@
    "group": "라운지",
    "bps": 12922.0,
    "eps": 781.0,
-   "per": 174.52,
-   "pbr": 10.55,
+   "per": 180.03,
+   "pbr": 10.88,
    "div_pct": 0.04,
    "roe_trailing_pct": 6.0
   },
@@ -183,9 +183,9 @@
    "group": "라운지",
    "bps": 50326.0,
    "eps": 6285.0,
-   "per": 11.68,
-   "pbr": 1.46,
-   "div_pct": 1.1,
+   "per": 12.01,
+   "pbr": 1.5,
+   "div_pct": 1.07,
    "roe_trailing_pct": 12.5
   },
   {
@@ -194,9 +194,9 @@
    "group": "라운지",
    "bps": 17419.0,
    "eps": 924.0,
-   "per": 83.87,
-   "pbr": 4.45,
-   "div_pct": 0.65,
+   "per": 87.23,
+   "pbr": 4.63,
+   "div_pct": 0.62,
    "roe_trailing_pct": 5.3
   },
   {
@@ -205,8 +205,8 @@
    "group": "라운지",
    "bps": 6007.0,
    "eps": 637.0,
-   "per": 35.01,
-   "pbr": 3.71,
+   "per": 35.87,
+   "pbr": 3.8,
    "div_pct": 0.31,
    "roe_trailing_pct": 10.6
   },
@@ -216,9 +216,9 @@
    "group": "라운지",
    "bps": 7278.0,
    "eps": 2256.0,
-   "per": 70.17,
-   "pbr": 21.75,
-   "div_pct": 0.51,
+   "per": 72.65,
+   "pbr": 22.52,
+   "div_pct": 0.49,
    "roe_trailing_pct": 31.0
   },
   {
@@ -227,9 +227,9 @@
    "group": "라운지",
    "bps": 21091.0,
    "eps": 1927.0,
-   "per": 17.02,
-   "pbr": 1.56,
-   "div_pct": 1.98,
+   "per": 17.31,
+   "pbr": 1.58,
+   "div_pct": 1.95,
    "roe_trailing_pct": 9.1
   },
   {
@@ -238,9 +238,9 @@
    "group": "라운지",
    "bps": 252555.0,
    "eps": 55832.0,
-   "per": 38.81,
-   "pbr": 8.58,
-   "div_pct": 0.35,
+   "per": 41.25,
+   "pbr": 9.12,
+   "div_pct": 0.33,
    "roe_trailing_pct": 22.1
   },
   {
@@ -250,8 +250,8 @@
    "bps": 210598.0,
    "eps": 0.0,
    "per": null,
-   "pbr": 0.94,
-   "div_pct": 0.5,
+   "pbr": 1.11,
+   "div_pct": 0.43,
    "roe_trailing_pct": 0.0
   },
   {
@@ -260,9 +260,9 @@
    "group": "라운지",
    "bps": 6353.0,
    "eps": 2041.0,
-   "per": 85.2,
-   "pbr": 27.37,
-   "div_pct": 0.21,
+   "per": 92.41,
+   "pbr": 29.69,
+   "div_pct": 0.2,
    "roe_trailing_pct": 32.1
   },
   {
@@ -272,7 +272,7 @@
    "bps": 17482.0,
    "eps": 0.0,
    "per": null,
-   "pbr": 3.83,
+   "pbr": 4.22,
    "div_pct": 0.0,
    "roe_trailing_pct": 0.0
   },
@@ -282,9 +282,9 @@
    "group": "라운지",
    "bps": 184396.0,
    "eps": 13009.0,
-   "per": 11.88,
-   "pbr": 0.84,
-   "div_pct": 1.7,
+   "per": 12.12,
+   "pbr": 0.86,
+   "div_pct": 1.67,
    "roe_trailing_pct": 7.1
   },
   {
@@ -293,9 +293,9 @@
    "group": "라운지",
    "bps": 12563.0,
    "eps": 925.0,
-   "per": 20.25,
-   "pbr": 1.49,
-   "div_pct": 1.95,
+   "per": 22.43,
+   "pbr": 1.65,
+   "div_pct": 1.76,
    "roe_trailing_pct": 7.4
   },
   {
@@ -305,7 +305,7 @@
    "bps": 86391.0,
    "eps": 0.0,
    "per": null,
-   "pbr": 3.96,
+   "pbr": 4.1,
    "div_pct": 0.0,
    "roe_trailing_pct": 0.0
   },
@@ -315,9 +315,9 @@
    "group": "형제",
    "bps": 56366.0,
    "eps": 20354.0,
-   "per": 26.58,
-   "pbr": 9.6,
-   "div_pct": 1.31,
+   "per": 28.4,
+   "pbr": 10.25,
+   "div_pct": 1.23,
    "roe_trailing_pct": 36.1
   },
   {
@@ -326,9 +326,9 @@
    "group": "형제",
    "bps": 439541.0,
    "eps": 36088.0,
-   "per": 8.62,
-   "pbr": 0.71,
-   "div_pct": 3.22,
+   "per": 8.81,
+   "pbr": 0.72,
+   "div_pct": 3.14,
    "roe_trailing_pct": 8.2
   },
   {
@@ -337,9 +337,9 @@
    "group": "형제",
    "bps": 14901.0,
    "eps": 3655.0,
-   "per": 10.41,
-   "pbr": 2.55,
-   "div_pct": 2.89,
+   "per": 10.55,
+   "pbr": 2.59,
+   "div_pct": 2.85,
    "roe_trailing_pct": 24.5
   },
   {
@@ -348,9 +348,9 @@
    "group": "형제",
    "bps": 12347.0,
    "eps": 2179.0,
-   "per": 28.5,
-   "pbr": 5.03,
-   "div_pct": 0.81,
+   "per": 29.78,
+   "pbr": 5.26,
+   "div_pct": 0.77,
    "roe_trailing_pct": 17.6
   },
   {
@@ -360,7 +360,7 @@
    "bps": 7328.0,
    "eps": 0.0,
    "per": null,
-   "pbr": 3.79,
+   "pbr": 3.66,
    "div_pct": 0.0,
    "roe_trailing_pct": 0.0
   },
@@ -370,9 +370,9 @@
    "group": "라운지",
    "bps": 128198.0,
    "eps": 9819.0,
-   "per": 30.91,
-   "pbr": 2.37,
-   "div_pct": 1.05,
+   "per": 30.09,
+   "pbr": 2.31,
+   "div_pct": 1.08,
    "roe_trailing_pct": 7.7
   },
   {
@@ -381,11 +381,11 @@
    "group": "라운지",
    "bps": 7728.0,
    "eps": 238.0,
-   "per": 68.78,
-   "pbr": 2.12,
+   "per": 70.17,
+   "pbr": 2.16,
    "div_pct": 0.0,
    "roe_trailing_pct": 3.1
   }
  ],
- "date": "2026-12-28"
+ "date": "2026-12-29"
 }
