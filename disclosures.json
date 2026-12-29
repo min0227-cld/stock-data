@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29 16:59 KST",
+ "updated": "2026-12-29 18:33 KST",
  "days": 3,
  "items": [
   {
@@ -31,6 +31,16 @@
    "filer": "일진홀딩스",
    "remark": "",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000466"
+  },
+  {
+   "code": "067310",
+   "name": "하나마이크론",
+   "group": "라운지",
+   "date": "2026-12-29",
+   "title": "주식등의대량보유상황보고서(일반)",
+   "filer": "최창호",
+   "remark": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000708"
   },
   {
    "code": "066970",
@@ -71,6 +81,16 @@
    "filer": "이정안",
    "remark": "",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000479"
+  },
+  {
+   "code": "018260",
+   "name": "삼성에스디에스",
+   "group": "라운지",
+   "date": "2026-12-29",
+   "title": "단일판매ㆍ공급계약체결",
+   "filer": "삼성에스디에스",
+   "remark": "유",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229801039"
   },
   {
    "code": "009150",
