@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-30 11:05 KST",
+ "updated": "2026-12-30 23:46 KST",
  "days": 3,
  "items": [
+  {
+   "code": "267260",
+   "name": "HD현대일렉트릭",
+   "group": "형제",
+   "date": "2026-12-30",
+   "title": "단일판매ㆍ공급계약체결",
+   "filer": "HD현대일렉트릭",
+   "remark": "유",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230801208"
+  },
   {
    "code": "119850",
    "name": "지엔씨에너지",
@@ -11,6 +21,196 @@
    "filer": "지엔씨에너지",
    "remark": "코",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230900114"
+  },
+  {
+   "code": "066970",
+   "name": "엘앤에프",
+   "group": "라운지",
+   "date": "2026-12-30",
+   "title": "타법인주식및출자증권취득결정",
+   "filer": "엘앤에프",
+   "remark": "유",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230800994"
+  },
+  {
+   "code": "066970",
+   "name": "엘앤에프",
+   "group": "라운지",
+   "date": "2026-12-30",
+   "title": "금전대여결정",
+   "filer": "엘앤에프",
+   "remark": "유",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230800920"
+  },
+  {
+   "code": "066970",
+   "name": "엘앤에프",
+   "group": "라운지",
+   "date": "2026-12-30",
+   "title": "[기재정정]금전대여결정",
+   "filer": "엘앤에프",
+   "remark": "유",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230800873"
+  },
+  {
+   "code": "060720",
+   "name": "KH바텍",
+   "group": "라운지",
+   "date": "2026-12-30",
+   "title": "교환청구권행사",
+   "filer": "KH바텍",
+   "remark": "코",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230901310"
+  },
+  {
+   "code": "058610",
+   "name": "에스피지",
+   "group": "놓친종목",
+   "date": "2026-12-30",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "filer": "여영길",
+   "remark": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000779"
+  },
+  {
+   "code": "042700",
+   "name": "한미반도체",
+   "group": "라운지",
+   "date": "2026-12-30",
+   "title": "주요사항보고서(자기주식처분결정)",
+   "filer": "한미반도체",
+   "remark": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000740"
+  },
+  {
+   "code": "042700",
+   "name": "한미반도체",
+   "group": "라운지",
+   "date": "2026-12-30",
+   "title": "[기재정정]단일판매ㆍ공급계약체결(자율공시)",
+   "filer": "한미반도체",
+   "remark": "유",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230800811"
+  },
+  {
+   "code": "035420",
+   "name": "NAVER",
+   "group": "라운지",
+   "date": "2026-12-30",
+   "title": "[기재정정]주식교환ㆍ이전결정(종속회사의주요경영사항)",
+   "filer": "NAVER",
+   "remark": "유",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230800280"
+  },
+  {
+   "code": "012330",
+   "name": "현대모비스",
+   "group": "핵심",
+   "date": "2026-12-30",
+   "title": "의결권대리행사권유참고서류",
+   "filer": "현대모비스",
+   "remark": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000785"
+  },
+  {
+   "code": "012330",
+   "name": "현대모비스",
+   "group": "핵심",
+   "date": "2026-12-30",
+   "title": "주주총회소집공고",
+   "filer": "현대모비스",
+   "remark": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000757"
+  },
+  {
+   "code": "006400",
+   "name": "삼성SDI",
+   "group": "핵심",
+   "date": "2026-12-30",
+   "title": "특수관계인과의내부거래",
+   "filer": "삼성SDI",
+   "remark": "공",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000922"
+  },
+  {
+   "code": "006400",
+   "name": "삼성SDI",
+   "group": "핵심",
+   "date": "2026-12-30",
+   "title": "특수관계인과의보험거래",
+   "filer": "삼성SDI",
+   "remark": "공",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000917"
+  },
+  {
+   "code": "006400",
+   "name": "삼성SDI",
+   "group": "핵심",
+   "date": "2026-12-30",
+   "title": "타법인주식및출자증권취득결정",
+   "filer": "삼성SDI",
+   "remark": "유",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230801039"
+  },
+  {
+   "code": "005930",
+   "name": "삼성전자",
+   "group": "핵심",
+   "date": "2026-12-30",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "filer": "양걸",
+   "remark": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230001042"
+  },
+  {
+   "code": "005930",
+   "name": "삼성전자",
+   "group": "핵심",
+   "date": "2026-12-30",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "filer": "이원진",
+   "remark": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230001039"
+  },
+  {
+   "code": "005380",
+   "name": "현대차",
+   "group": "형제",
+   "date": "2026-12-30",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "filer": "박성린",
+   "remark": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230001029"
+  },
+  {
+   "code": "000990",
+   "name": "DB하이텍",
+   "group": "라운지",
+   "date": "2026-12-30",
+   "title": "주식등의대량보유상황보고서(일반)",
+   "filer": "DB",
+   "remark": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000741"
+  },
+  {
+   "code": "000660",
+   "name": "SK하이닉스",
+   "group": "놓친종목",
+   "date": "2026-12-30",
+   "title": "유형자산취득결정",
+   "filer": "SK하이닉스",
+   "remark": "유",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230801171"
+  },
+  {
+   "code": "000660",
+   "name": "SK하이닉스",
+   "group": "놓친종목",
+   "date": "2026-12-30",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "filer": "김성한",
+   "remark": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000787"
   },
   {
    "code": "437730",
