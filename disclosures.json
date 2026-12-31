@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-31 01:33 KST",
+ "updated": "2026-12-31 10:53 KST",
  "days": 3,
  "items": [
+  {
+   "code": "005930",
+   "name": "삼성전자",
+   "group": "핵심",
+   "date": "2026-12-31",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "filer": "박순철",
+   "remark": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000024"
+  },
   {
    "code": "267260",
    "name": "HD현대일렉트릭",
