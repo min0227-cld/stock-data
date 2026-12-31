@@ -1,7 +1,37 @@
 {
- "updated": "2026-12-31 10:53 KST",
+ "updated": "2026-12-31 23:57 KST",
  "days": 3,
  "items": [
+  {
+   "code": "298040",
+   "name": "효성중공업",
+   "group": "라운지",
+   "date": "2026-12-31",
+   "title": "금전대여결정",
+   "filer": "효성중공업",
+   "remark": "유",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231800481"
+  },
+  {
+   "code": "005930",
+   "name": "삼성전자",
+   "group": "핵심",
+   "date": "2026-12-31",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "filer": "김수목",
+   "remark": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000632"
+  },
+  {
+   "code": "005930",
+   "name": "삼성전자",
+   "group": "핵심",
+   "date": "2026-12-31",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "filer": "최원준",
+   "remark": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000628"
+  },
   {
    "code": "005930",
    "name": "삼성전자",
